@@ -1,0 +1,15 @@
+{
+  "time": "2026-11-18T18:44:37.604Z",
+  "filesCompared": 283,
+  "changed": [],
+  "unchanged": true,
+  "excluded": [
+    "node_modules",
+    "dist",
+    "build",
+    "uploads",
+    ".git",
+    ".local-mail",
+    ".env*"
+  ]
+}

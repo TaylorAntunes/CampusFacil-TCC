@@ -1,0 +1,23 @@
+{
+  "version": "PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "migrations": [
+    "20250930183940_add_category_to_advertisement",
+    "20250930184250_create_notifications_table",
+    "20251027112057_add_category_model",
+    "20251027114315_add_user_profile_fields",
+    "20251027125233_add_order_model",
+    "20251104162704_add_message_to_service_request",
+    "20251104164659_make_advertisement_id_optional_in_service_request",
+    "20251104203307_fix_request_status_enum",
+    "20251104205515_fix_request_status_enum",
+    "20251104215407_add_metadata_to_notification",
+    "20251104222854_create_message_model",
+    "20251106134744_cascade_delete",
+    "20251111175343_add_unique_constraint_to_review",
+    "20251111190059_add_avatar_url_to_user",
+    "20260405120000_add_image_to_advertisements",
+    "20260406120000_add_public_profile_fields",
+    "20261118090000_security_sessions_and_constraints",
+    "20261123090000_notification_recipient_integrity"
+  ]
+}

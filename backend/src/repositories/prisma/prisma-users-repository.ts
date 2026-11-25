@@ -1,14 +1,18 @@
 import type { Prisma } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
 import type { UsersRepository } from '../users-repository'
+import { publicSellerSelect } from '@/utils/public-seller-profile'
 
 export class PrismaUsersRepository implements UsersRepository {
   async findAllSellers() {
-    // Considera usuários com role MEMBER como sellers (ajuste se necessário)
     return prisma.user.findMany({
       where: { role: 'MEMBER' },
+      select: publicSellerSelect,
       orderBy: { created_at: 'desc' },
     })
+  }
+  async findPublicSellerById(id: string) {
+    return prisma.user.findUnique({ where: { id }, select: publicSellerSelect })
   }
   async findById(id: string) {
     const user = await prisma.user.findUnique({

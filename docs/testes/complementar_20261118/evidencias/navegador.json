@@ -1,0 +1,11 @@
+{
+  "browser": "159.0.8154.6",
+  "playwright": "1.65.1",
+  "headless": true,
+  "viewport": {
+    "width": 1366,
+    "height": 768
+  },
+  "dpr": 1,
+  "externalResources": "Bloqueados para manter o método da rodada anterior; fontes/imagens remotas podem usar fallback."
+}

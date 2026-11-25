@@ -1,0 +1,515 @@
+{
+  "tables": {
+    "users": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "name": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "email": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "password_hash": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "role": {
+          "type": "ROLE",
+          "nullable": false,
+          "default": "'MEMBER'"
+        },
+        "created_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "bio": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "course": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "semester": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "avatar_url": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "location": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "response_time": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "skills": {
+          "type": "TEXT[]",
+          "nullable": true,
+          "default": "ARRAY[]::TEXT[]"
+        },
+        "email_verified_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": true,
+          "default": null
+        },
+        "verification_token_hash": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "verification_expires_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": true,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "advertisements": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "title": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "description": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "price": {
+          "type": "DECIMAL(65,30)",
+          "nullable": false,
+          "default": null
+        },
+        "availability": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "created_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "authorId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "categoryId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "image": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "service_requests": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "status": {
+          "type": "REQUESTSTATUS",
+          "nullable": false,
+          "default": "'PENDING'"
+        },
+        "created_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "updated_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": null
+        },
+        "advertisementId": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "requesterId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "message": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "reviews": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "rating": {
+          "type": "INTEGER",
+          "nullable": false,
+          "default": null
+        },
+        "comment": {
+          "type": "TEXT",
+          "nullable": true,
+          "default": null
+        },
+        "created_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "advertisementId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "reviewerId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "notifications": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "recipientId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "type": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "message": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "read": {
+          "type": "BOOLEAN",
+          "nullable": false,
+          "default": "FALSE"
+        },
+        "created_at": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "metadata": {
+          "type": "JSONB",
+          "nullable": true,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "categories": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "name": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "orders": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "createdAt": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "updatedAt": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": null
+        },
+        "serviceRequestId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "messages": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "senderId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "receiverId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "content": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "createdAt": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": "CURRENT_TIMESTAMP"
+        },
+        "read": {
+          "type": "BOOLEAN",
+          "nullable": false,
+          "default": "FALSE"
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    },
+    "sessions": {
+      "columns": {
+        "id": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "userId": {
+          "type": "TEXT",
+          "nullable": false,
+          "default": null
+        },
+        "expiresAt": {
+          "type": "TIMESTAMP(3)",
+          "nullable": false,
+          "default": null
+        },
+        "revokedAt": {
+          "type": "TIMESTAMP(3)",
+          "nullable": true,
+          "default": null
+        }
+      },
+      "pk": [
+        "id"
+      ]
+    }
+  },
+  "enums": {
+    "Role": [
+      "ADMIN",
+      "MEMBER"
+    ],
+    "RequestStatus": [
+      "PENDING",
+      "ACCEPTED",
+      "REJECTED",
+      "COMPLETED",
+      "CANCELLED",
+      "IN_PROGRESS"
+    ]
+  },
+  "indexes": {
+    "users_email_key": {
+      "table": "users",
+      "unique": true,
+      "columns": [
+        "email"
+      ]
+    },
+    "categories_name_key": {
+      "table": "categories",
+      "unique": true,
+      "columns": [
+        "name"
+      ]
+    },
+    "orders_serviceRequestId_key": {
+      "table": "orders",
+      "unique": true,
+      "columns": [
+        "serviceRequestId"
+      ]
+    },
+    "reviews_reviewerId_advertisementId_key": {
+      "table": "reviews",
+      "unique": true,
+      "columns": [
+        "reviewerId",
+        "advertisementId"
+      ]
+    },
+    "users_verification_token_hash_key": {
+      "table": "users",
+      "unique": true,
+      "columns": [
+        "verification_token_hash"
+      ]
+    },
+    "sessions_userId_idx": {
+      "table": "sessions",
+      "unique": false,
+      "columns": [
+        "userId"
+      ]
+    }
+  },
+  "fks": {
+    "advertisements_categoryId_fkey": {
+      "table": "advertisements",
+      "column": "categoryId",
+      "references": "categories.id",
+      "onDelete": "RESTRICT",
+      "onUpdate": "CASCADE"
+    },
+    "advertisements_authorId_fkey": {
+      "table": "advertisements",
+      "column": "authorId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "service_requests_advertisementId_fkey": {
+      "table": "service_requests",
+      "column": "advertisementId",
+      "references": "advertisements.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "service_requests_requesterId_fkey": {
+      "table": "service_requests",
+      "column": "requesterId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "orders_serviceRequestId_fkey": {
+      "table": "orders",
+      "column": "serviceRequestId",
+      "references": "service_requests.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "reviews_advertisementId_fkey": {
+      "table": "reviews",
+      "column": "advertisementId",
+      "references": "advertisements.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "reviews_reviewerId_fkey": {
+      "table": "reviews",
+      "column": "reviewerId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "messages_senderId_fkey": {
+      "table": "messages",
+      "column": "senderId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "messages_receiverId_fkey": {
+      "table": "messages",
+      "column": "receiverId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    },
+    "sessions_userId_fkey": {
+      "table": "sessions",
+      "column": "userId",
+      "references": "users.id",
+      "onDelete": "CASCADE",
+      "onUpdate": "CASCADE"
+    }
+  },
+  "checks": {
+    "advertisements_price_nonnegative": {
+      "table": "advertisements",
+      "expression": "(\"price\" >= 0)",
+      "notValid": true
+    },
+    "reviews_rating_range": {
+      "table": "reviews",
+      "expression": "(\"rating\" BETWEEN 1 AND 5)",
+      "notValid": true
+    }
+  }
+}

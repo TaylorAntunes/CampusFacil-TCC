@@ -1,0 +1,911 @@
+[
+  {
+    "time": "2026-11-23T13:49:02.696Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 400,
+    "durationMs": 49.11819999999989,
+    "request": {
+      "name": "Dominio invalido",
+      "email": "est.mwtbnmop@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "O cadastro é permitido apenas com e-mail institucional @aluno.ifce.edu.br."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:02.750Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 400,
+    "durationMs": 5.859200000000101,
+    "request": {
+      "name": "Dominio invalido",
+      "email": "est.mwtbnmop@gmail.com",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "O cadastro é permitido apenas com e-mail institucional @aluno.ifce.edu.br."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:02.758Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 400,
+    "durationMs": 4.407600000000002,
+    "request": {
+      "name": "Dominio invalido",
+      "email": "est.mwtbnmop@aluno.ifce.edu.br.evil.test",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "O cadastro é permitido apenas com e-mail institucional @aluno.ifce.edu.br."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:02.768Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 400,
+    "durationMs": 6.652700000000095,
+    "request": {
+      "name": "Dominio invalido",
+      "email": "est.mwtbnmop@evilaluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "O cadastro é permitido apenas com e-mail institucional @aluno.ifce.edu.br."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:02.779Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 400,
+    "durationMs": 6.407899999999927,
+    "request": {
+      "name": "Dominio invalido",
+      "email": "est.mwtbnmop@sub.aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "O cadastro é permitido apenas com e-mail institucional @aluno.ifce.edu.br."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:03.311Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 525.8654999999999,
+    "request": {
+      "name": "Estudante Misto",
+      "email": " est.mwtbnmop.MISTO@ALUNO.IFCE.EDU.BR ",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:03.643Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 403,
+    "durationMs": 330.72100000000023,
+    "request": {
+      "email": "est.mwtbnmop.MISTO@ALUNO.IFCE.EDU.BR",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "code": "EMAIL_NOT_VERIFIED",
+      "message": "Confirme seu e-mail institucional antes de entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:03.667Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 19.47689999999966,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:03.677Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 400,
+    "durationMs": 8.471799999999803,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Link inválido, expirado ou já utilizado. Solicite uma nova confirmação."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:04.013Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 334.36389999999983,
+    "request": {
+      "email": "est.mwtbnmop.MISTO@ALUNO.IFCE.EDU.BR",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:04.023Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 400,
+    "durationMs": 5.987799999999879,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Link inválido, expirado ou já utilizado. Solicite uma nova confirmação."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:04.365Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 339.34130000000005,
+    "request": {
+      "name": "Estudante Expira",
+      "email": "est.mwtbnmop.expira@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:04.379Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 400,
+    "durationMs": 6.491800000000239,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Link inválido, expirado ou já utilizado. Solicite uma nova confirmação."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:04.711Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 403,
+    "durationMs": 329.8092999999999,
+    "request": {
+      "email": "est.mwtbnmop.expira@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "code": "EMAIL_NOT_VERIFIED",
+      "message": "Confirme seu e-mail institucional antes de entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.041Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 326.1131999999998,
+    "request": {
+      "name": "Estudante Reenvio",
+      "email": "est.mwtbnmop.reenvio@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.060Z",
+    "method": "POST",
+    "route": "/users/resend-verification",
+    "status": 200,
+    "durationMs": 13.189699999999903,
+    "request": {
+      "email": "est.mwtbnmop.reenvio@aluno.ifce.edu.br"
+    },
+    "response": {
+      "message": "Se houver uma conta pendente para esse e-mail, a confirmação será enviada."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.092Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 7.95450000000028,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.430Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 334.3947000000003,
+    "request": {
+      "name": "Estudante prestador",
+      "email": "est.mwtbnmop.prestador@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.446Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 9.629799999999705,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.770Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 321.6183999999994,
+    "request": {
+      "email": "est.mwtbnmop.prestador@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:05.784Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 11.825599999999213,
+    "response": {
+      "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+      "name": "Estudante prestador",
+      "email": "est.mwtbnmop.prestador@aluno.ifce.edu.br",
+      "email_verified_at": "2026-11-23T13:49:05.441Z",
+      "course": null,
+      "semester": null,
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-23T13:49:05.420Z"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.123Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 337.2065999999995,
+    "request": {
+      "name": "Estudante solicitante",
+      "email": "est.mwtbnmop.solicitante@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.139Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 8.862699999999677,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.481Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 339.82720000000063,
+    "request": {
+      "email": "est.mwtbnmop.solicitante@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.491Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 7.412600000000566,
+    "response": {
+      "id": "54df03c5-f170-4829-88b6-d1bcefd79576",
+      "name": "Estudante solicitante",
+      "email": "est.mwtbnmop.solicitante@aluno.ifce.edu.br",
+      "email_verified_at": "2026-11-23T13:49:06.134Z",
+      "course": null,
+      "semester": null,
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-23T13:49:06.112Z"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.823Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 330.0116000000007,
+    "request": {
+      "name": "Estudante terceiro",
+      "email": "est.mwtbnmop.terceiro@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:06.839Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 8.395899999999529,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.162Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 321.9317000000001,
+    "request": {
+      "email": "est.mwtbnmop.terceiro@aluno.ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.170Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 5.278500000000349,
+    "response": {
+      "id": "8b968be0-01f4-4f5f-ba61-cb16b01122c2",
+      "name": "Estudante terceiro",
+      "email": "est.mwtbnmop.terceiro@aluno.ifce.edu.br",
+      "email_verified_at": "2026-11-23T13:49:06.834Z",
+      "course": null,
+      "semester": null,
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-23T13:49:06.813Z"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.196Z",
+    "method": "POST",
+    "route": "/advertisements",
+    "status": 201,
+    "durationMs": 18.16939999999977,
+    "request": {
+      "title": "Monitoria para estudantes mwtbnmop",
+      "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+      "price": 20,
+      "availability": "ACTIVE",
+      "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51"
+    },
+    "response": ""
+  },
+  {
+    "time": "2026-11-23T13:49:07.211Z",
+    "method": "GET",
+    "route": "/sellers",
+    "status": 200,
+    "durationMs": 10.782999999999447,
+    "response": {
+      "sellers": [
+        {
+          "id": "8b968be0-01f4-4f5f-ba61-cb16b01122c2",
+          "name": "Estudante terceiro",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:06.813Z"
+        },
+        {
+          "id": "54df03c5-f170-4829-88b6-d1bcefd79576",
+          "name": "Estudante solicitante",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:06.112Z"
+        },
+        {
+          "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "name": "Estudante prestador",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:05.420Z"
+        },
+        {
+          "id": "9729c6b3-a653-4be5-9f22-114cd5f276c3",
+          "name": "Estudante Reenvio",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:05.030Z"
+        },
+        {
+          "id": "4db7832a-ef52-4dd4-87e5-9c5e63612384",
+          "name": "Estudante Expira",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:04.354Z"
+        },
+        {
+          "id": "48e2c5e3-6b14-4295-94fa-28b581e4b3d8",
+          "name": "Estudante Misto",
+          "avatar_url": null,
+          "bio": null,
+          "location": null,
+          "response_time": null,
+          "skills": [],
+          "created_at": "2026-11-23T13:49:03.289Z"
+        }
+      ]
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.246Z",
+    "method": "GET",
+    "route": "/sellers/3ccfe529-0138-4976-8058-0a02822d6844",
+    "status": 200,
+    "durationMs": 29.12369999999919,
+    "response": {
+      "seller": {
+        "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+        "name": "Estudante prestador",
+        "avatar_url": null,
+        "bio": null,
+        "location": null,
+        "response_time": null,
+        "skills": [],
+        "created_at": "2026-11-23T13:49:05.420Z"
+      },
+      "advertisements": [
+        {
+          "id": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "title": "Monitoria para estudantes mwtbnmop",
+          "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+          "price": "20",
+          "image": null,
+          "availability": "ACTIVE",
+          "created_at": "2026-11-23T13:49:07.191Z",
+          "authorId": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51",
+          "category": {
+            "id": "3f91b7e7-024d-4437-9933-eef32367dd51",
+            "name": "Monitoria estudantes mwtbnmop"
+          },
+          "author": {
+            "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+            "name": "Estudante prestador",
+            "avatar_url": null
+          },
+          "reviews": []
+        }
+      ]
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.262Z",
+    "method": "GET",
+    "route": "/advertisements/61ce46d8-ac64-4795-b650-59f6bae71ab2",
+    "status": 200,
+    "durationMs": 10.819700000000012,
+    "response": {
+      "advertisement": {
+        "id": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+        "title": "Monitoria para estudantes mwtbnmop",
+        "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+        "price": "20",
+        "image": null,
+        "availability": "ACTIVE",
+        "created_at": "2026-11-23T13:49:07.191Z",
+        "authorId": "3ccfe529-0138-4976-8058-0a02822d6844",
+        "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51",
+        "author": {
+          "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "name": "Estudante prestador",
+          "avatar_url": null,
+          "bio": null,
+          "created_at": "2026-11-23T13:49:05.420Z"
+        },
+        "category": {
+          "id": "3f91b7e7-024d-4437-9933-eef32367dd51",
+          "name": "Monitoria estudantes mwtbnmop"
+        },
+        "reviews": []
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.272Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 6.01510000000053,
+    "response": {
+      "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+      "name": "Estudante prestador",
+      "email": "est.mwtbnmop.prestador@aluno.ifce.edu.br",
+      "email_verified_at": "2026-11-23T13:49:05.441Z",
+      "course": "Curso privado de teste",
+      "semester": "2",
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-23T13:49:05.420Z"
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.287Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 403,
+    "durationMs": 10.750900000000001,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5,
+      "comment": "Avaliação inválida de teste"
+    },
+    "response": {
+      "message": "Somente quem concluiu uma contratação pode avaliar o serviço."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.297Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 403,
+    "durationMs": 8.137899999999718,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5,
+      "comment": "Avaliação inválida de teste"
+    },
+    "response": {
+      "message": "Somente quem concluiu uma contratação pode avaliar o serviço."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.327Z",
+    "method": "POST",
+    "route": "/service-requests",
+    "status": 201,
+    "durationMs": 26.397799999999734,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "message": "Solicitação de teste para verificar início do serviço."
+    },
+    "response": ""
+  },
+  {
+    "time": "2026-11-23T13:49:07.342Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 403,
+    "durationMs": 10.275900000000547,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5
+    },
+    "response": {
+      "message": "Somente quem concluiu uma contratação pode avaliar o serviço."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:07.380Z",
+    "method": "PATCH",
+    "route": "/service-requests/3a438451-c9f0-486f-a532-1fca14495e27/status",
+    "status": 200,
+    "durationMs": 34.02469999999994,
+    "request": {
+      "status": "ACCEPTED"
+    },
+    "response": {
+      "serviceRequest": {
+        "id": "3a438451-c9f0-486f-a532-1fca14495e27",
+        "status": "ACCEPTED",
+        "created_at": "2026-11-23T13:49:07.314Z",
+        "updated_at": "2026-11-23T13:49:07.363Z",
+        "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+        "requesterId": "54df03c5-f170-4829-88b6-d1bcefd79576",
+        "message": "Solicitação de teste para verificar início do serviço.",
+        "advertisement": {
+          "id": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "title": "Monitoria para estudantes mwtbnmop",
+          "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+          "price": "20",
+          "image": null,
+          "availability": "ACTIVE",
+          "created_at": "2026-11-23T13:49:07.191Z",
+          "authorId": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51",
+          "author": {
+            "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+            "name": "Estudante prestador",
+            "avatar_url": null
+          }
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:13.091Z",
+    "method": "PATCH",
+    "route": "/service-requests/3a438451-c9f0-486f-a532-1fca14495e27/status",
+    "status": 200,
+    "durationMs": 35.36269999999968,
+    "request": {
+      "status": "IN_PROGRESS"
+    },
+    "response": {
+      "serviceRequest": {
+        "id": "3a438451-c9f0-486f-a532-1fca14495e27",
+        "status": "IN_PROGRESS",
+        "created_at": "2026-11-23T13:49:07.314Z",
+        "updated_at": "2026-11-23T13:49:13.071Z",
+        "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+        "requesterId": "54df03c5-f170-4829-88b6-d1bcefd79576",
+        "message": "Solicitação de teste para verificar início do serviço.",
+        "advertisement": {
+          "id": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "title": "Monitoria para estudantes mwtbnmop",
+          "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+          "price": "20",
+          "image": null,
+          "availability": "ACTIVE",
+          "created_at": "2026-11-23T13:49:07.191Z",
+          "authorId": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51",
+          "author": {
+            "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+            "name": "Estudante prestador",
+            "avatar_url": null
+          }
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:14.972Z",
+    "method": "PATCH",
+    "route": "/service-requests/3a438451-c9f0-486f-a532-1fca14495e27/status",
+    "status": 403,
+    "durationMs": 18.28859999999986,
+    "request": {
+      "status": "IN_PROGRESS"
+    },
+    "response": {
+      "message": "Voce nao pode alterar este pedido."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:14.987Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 403,
+    "durationMs": 10.058100000000195,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5
+    },
+    "response": {
+      "message": "Somente quem concluiu uma contratação pode avaliar o serviço."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:15.018Z",
+    "method": "PATCH",
+    "route": "/service-requests/3a438451-c9f0-486f-a532-1fca14495e27/status",
+    "status": 200,
+    "durationMs": 25.32850000000144,
+    "request": {
+      "status": "COMPLETED"
+    },
+    "response": {
+      "serviceRequest": {
+        "id": "3a438451-c9f0-486f-a532-1fca14495e27",
+        "status": "COMPLETED",
+        "created_at": "2026-11-23T13:49:07.314Z",
+        "updated_at": "2026-11-23T13:49:15.007Z",
+        "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+        "requesterId": "54df03c5-f170-4829-88b6-d1bcefd79576",
+        "message": "Solicitação de teste para verificar início do serviço.",
+        "advertisement": {
+          "id": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "title": "Monitoria para estudantes mwtbnmop",
+          "description": "Serviço fictício para regressões anteriores aos testes de uso.",
+          "price": "20",
+          "image": null,
+          "availability": "ACTIVE",
+          "created_at": "2026-11-23T13:49:07.191Z",
+          "authorId": "3ccfe529-0138-4976-8058-0a02822d6844",
+          "categoryId": "3f91b7e7-024d-4437-9933-eef32367dd51",
+          "author": {
+            "id": "3ccfe529-0138-4976-8058-0a02822d6844",
+            "name": "Estudante prestador",
+            "avatar_url": null
+          }
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:15.042Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 201,
+    "durationMs": 21.70550000000003,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5,
+      "comment": "Serviço fictício concluído nos testes."
+    },
+    "response": ""
+  },
+  {
+    "time": "2026-11-23T13:49:15.101Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 409,
+    "durationMs": 55.93419999999969,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 5
+    },
+    "response": {
+      "message": "Este registro já existe."
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:15.116Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 400,
+    "durationMs": 8.954400000000533,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 0
+    },
+    "response": {
+      "message": "Dados inválidos.",
+      "issues": {
+        "formErrors": [],
+        "fieldErrors": {
+          "rating": [
+            "Too small: expected number to be >=1"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:15.131Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 400,
+    "durationMs": 11.709799999998722,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 6
+    },
+    "response": {
+      "message": "Dados inválidos.",
+      "issues": {
+        "formErrors": [],
+        "fieldErrors": {
+          "rating": [
+            "Too big: expected number to be <=5"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "time": "2026-11-23T13:49:15.138Z",
+    "method": "POST",
+    "route": "/reviews",
+    "status": 400,
+    "durationMs": 4.777699999998731,
+    "request": {
+      "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+      "rating": 2.5
+    },
+    "response": {
+      "message": "Dados inválidos.",
+      "issues": {
+        "formErrors": [],
+        "fieldErrors": {
+          "rating": [
+            "Invalid input: expected int, received number"
+          ]
+        }
+      }
+    }
+  }
+]

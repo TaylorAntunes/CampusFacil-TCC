@@ -1,0 +1,112 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#f5f7fa"
+    primaryTextColor: "#182536"
+    primaryBorderColor: "#45546a"
+    lineColor: "#45546a"
+  er:
+    layoutDirection: TB
+    minEntityWidth: 130
+    entityPadding: 8
+    fontSize: 16
+    nodeSpacing: 28
+    rankSpacing: 35
+---
+erDiagram
+  direction TB
+  User["User (users)"] {
+    String id PK
+    String name
+    String email UK
+    String password_hash
+    DateTime? email_verified_at
+    String? verification_token_hash UK
+    DateTime? verification_expires_at
+    String? course
+    String? semester
+    String? bio
+    String? avatar_url
+    String? location
+    String? response_time
+    String[] skills
+    Role role
+    DateTime created_at
+  }
+  Advertisement["Advertisement (advertisements)"] {
+    String id PK
+    String title
+    String description
+    Decimal price
+    String? image
+    String availability
+    DateTime created_at
+    String authorId FK
+    String categoryId FK
+  }
+  Category["Category (categories)"] {
+    String id PK
+    String name UK
+  }
+  ServiceRequest["ServiceRequest (service_requests)"] {
+    String id PK
+    RequestStatus status
+    DateTime created_at
+    DateTime updated_at
+    String? advertisementId FK
+    String requesterId FK
+    String? message
+  }
+  Order["Order (orders)"] {
+    String id PK
+    DateTime createdAt
+    DateTime updatedAt
+    String serviceRequestId FK,UK
+  }
+  Review["Review (reviews)"] {
+    String id PK
+    Int rating
+    String? comment
+    DateTime created_at
+    String advertisementId FK "U1"
+    String reviewerId FK "U1"
+  }
+  Notification["Notification (notifications)"] {
+    String id PK
+    String recipientId
+    String type
+    String message
+    Boolean read
+    DateTime created_at
+    Json? metadata
+  }
+  Message["Message (messages)"] {
+    String id PK
+    String senderId FK
+    String receiverId FK
+    String content
+    Boolean read
+    DateTime createdAt
+  }
+  Session["Session (sessions)"] {
+    String id PK
+    String userId FK
+    DateTime expiresAt
+    DateTime? revokedAt
+  }
+  User ||--o{ Advertisement : "author"
+  Category ||--o{ Advertisement : "category"
+  Advertisement o|--o{ ServiceRequest : "advertisement"
+  User ||--o{ ServiceRequest : "requester"
+  ServiceRequest ||--o| Order : "serviceRequest"
+  Advertisement ||--o{ Review : "advertisement"
+  User ||--o{ Review : "reviewer"
+  User ||--o{ Message : "sender"
+  User ||--o{ Message : "receiver"
+  User ||--o{ Session : "user"
+  %% U1 = UNIQUE (reviewerId, advertisementId), em conjunto.
+  %% Notification.recipientId e metadata NAO sao FKs no schema.
+  %% Todas as PKs sao String @default(uuid()); tipos PostgreSQL no relatorio.

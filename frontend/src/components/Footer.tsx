@@ -14,7 +14,7 @@ export function Footer() {
               <span className="text-xl font-bold tracking-tight">CampusFácil</span>
             </Link>
             <p className="mt-3 max-w-md text-sm text-muted-foreground">
-              Serviços internos da comunidade acadêmica do IFCE. Cadastro com e-mail institucional @ifce.edu.br.
+              Serviços internos da comunidade acadêmica do IFCE. Cadastro com e-mail institucional @aluno.ifce.edu.br.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-5 text-sm text-muted-foreground">

@@ -1,0 +1,1382 @@
+[
+  {
+    "time": "2026-11-18T18:43:02.192Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:02.281Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:02.445Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:10.458Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:10.717Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:10.782Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:10.787Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:12.448Z",
+    "kind": "error",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:13.006Z",
+    "kind": "error",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:13.110Z",
+    "kind": "error",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:13.128Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:13.128Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:13.292Z",
+    "kind": "error",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:13.292Z",
+    "kind": "error",
+    "url": "http://localhost:5274/service/2b75be3f-9107-46d1-a06b-12841d14f526",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:14.977Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:15.287Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:15.355Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:15.355Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:15.355Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:15.501Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:16.693Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:16.750Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.338Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.510Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.511Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.511Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.511Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.511Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.552Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:17.554Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:17.727Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.727Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:17.727Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:18.900Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.147Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.180Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:19.180Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:19.185Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.185Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.185Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.185Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.186Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.252Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.253Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:19.254Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:20.290Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:20.599Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:20.632Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:20.632Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:21.832Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.832Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.832Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.832Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.833Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.868Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.868Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:21.868Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:22.104Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:22.365Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:22.389Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:22.408Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:22.408Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:22.467Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:22.468Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:23.631Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:23.975Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:24.031Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:24.032Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:24.032Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:24.210Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:24.210Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:24.855Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:25.190Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:25.212Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:25.231Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:25.231Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:25.307Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:25.342Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:26.509Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:26.840Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:26.897Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:26.897Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:26.898Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:27.019Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:27.044Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:27.690Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:28.001Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:28.048Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:28.086Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:28.086Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:28.343Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:29.523Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:29.790Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:29.822Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:29.849Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:29.849Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:30.055Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:30.749Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:31.018Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:31.048Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:31.078Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:31.078Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:31.205Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:32.407Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:32.752Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:32.790Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:32.790Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:32.790Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:32.879Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:33.730Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:33.770Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.267Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.349Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.349Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.349Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.349Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.349Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.370Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:34.371Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:34.550Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.550Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:34.550Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:36.436Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:36.493Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:36.993Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:37.118Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:37.118Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:38.509Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:38.559Z",
+    "kind": "error",
+    "url": "http://localhost:5274/login",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:39.098Z",
+    "kind": "error",
+    "url": "http://localhost:5274/login",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:39.188Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/login",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:39.188Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/login",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:40.601Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:40.639Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:41.163Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:41.270Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/explore",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:41.270Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/explore",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:41.842Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:41.842Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:43.251Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:43.285Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:43.671Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:43.763Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:43.775Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:43.775Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:43.906Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:43.906Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:45.360Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:45.391Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:45.803Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:45.857Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:45.857Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:45.861Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:45.986Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:46.011Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:47.453Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:47.508Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:47.873Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:47.965Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:48.056Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:48.056Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:48.247Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:49.837Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:49.882Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:50.237Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:50.362Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:50.376Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:50.377Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:50.508Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:51.976Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:52.005Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.381Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.520Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.520Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.520Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.520Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.520Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.534Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:52.535Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:52.639Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.639Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:52.639Z",
+    "kind": "error",
+    "url": "http://localhost:5274/",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:54.394Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:54.429Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:54.801Z",
+    "kind": "error",
+    "url": "http://localhost:5274/register",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:54.903Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:54.903Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/register",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:56.273Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:56.310Z",
+    "kind": "error",
+    "url": "http://localhost:5274/login",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:56.769Z",
+    "kind": "error",
+    "url": "http://localhost:5274/login",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:56.830Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/login",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:56.830Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/login",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:58.252Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:43:58.294Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:58.709Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:58.823Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/explore",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:43:58.823Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/explore",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:43:59.373Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:43:59.373Z",
+    "kind": "error",
+    "url": "http://localhost:5274/explore",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:00.795Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:44:00.830Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:01.327Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:01.371Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:01.388Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:44:01.389Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:44:01.497Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:01.497Z",
+    "kind": "error",
+    "url": "http://localhost:5274/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:02.983Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:44:03.046Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:03.474Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:03.519Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:03.529Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:44:03.529Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:44:03.641Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:03.656Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:03.681Z",
+    "kind": "error",
+    "url": "http://localhost:5274/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:05.107Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:44:05.147Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:05.531Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:05.619Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:05.704Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:44:05.704Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/dashboard",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:44:05.870Z",
+    "kind": "error",
+    "url": "http://localhost:5274/dashboard",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:07.465Z",
+    "kind": "pageerror",
+    "url": "about:blank",
+    "message": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  {
+    "time": "2026-11-18T18:44:07.510Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:07.896Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:07.989Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  },
+  {
+    "time": "2026-11-18T18:44:08.005Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition."
+  },
+  {
+    "time": "2026-11-18T18:44:08.006Z",
+    "kind": "warning",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+  },
+  {
+    "time": "2026-11-18T18:44:08.111Z",
+    "kind": "error",
+    "url": "http://localhost:5274/meus-pedidos",
+    "message": "Failed to load resource: net::ERR_FAILED"
+  }
+]

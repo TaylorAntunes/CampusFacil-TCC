@@ -1,7 +1,7 @@
 import { FastifyRequest, FastifyReply } from 'fastify'
 import { z } from 'zod'
 import { makeGetSellerProfileService } from '@/services/factories/make-get-seller-profile-service'
-import { serializeUserProfile } from '@/utils/serialize-user-profile'
+import { serializePublicSeller } from '@/utils/public-seller-profile'
 
 export async function getSellerProfileController(
   request: FastifyRequest,
@@ -17,7 +17,7 @@ export async function getSellerProfileController(
   const { seller, advertisements } = await service.execute(sellerId)
 
   return reply.status(200).send({
-    seller: serializeUserProfile(seller),
+    seller: serializePublicSeller(seller),
     advertisements,
   })
 }

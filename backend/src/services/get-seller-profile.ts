@@ -9,7 +9,7 @@ export class GetSellerProfileService {
   ) {}
 
   async execute(sellerId: string) {
-    const seller = await this.usersRepository.findById(sellerId)
+    const seller = await this.usersRepository.findPublicSellerById(sellerId)
 
     if (!seller) {
       throw new ResourceNotFoundError()

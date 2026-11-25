@@ -1,0 +1,5 @@
+{
+  "filesCompared": 285,
+  "changedDuringTests": [],
+  "meaning": "As fontes corrigidas foram copiadas antes dos testes; esta comparação prova que a execução não editou novamente backend/frontend."
+}

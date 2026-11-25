@@ -1,0 +1,15 @@
+{
+  "mermaid": "11.16.0",
+  "renderer": "Chromium via Playwright",
+  "source": "MODELO_LOGICO.mmd",
+  "diagramWidth": 1227.31640625,
+  "diagramHeight": 1544,
+  "page": {
+    "width": 2480,
+    "height": 3508,
+    "dpi": 300,
+    "paper": "A4 retrato",
+    "vector": "MODELO_LOGICO.svg"
+  },
+  "layout": "Mermaid original, encaixado proporcionalmente em página com título e legenda; sem entidades duplicadas."
+}

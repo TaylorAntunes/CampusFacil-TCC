@@ -1,0 +1,45 @@
+{
+  "method": "Análise estática de todas as instruções DDL das 17 migrations, em ordem lexical, versus DDL gerada offline pelo Prisma instalado. Sem aplicação SQL, shadow database, introspecção ou conexão ao PostgreSQL.",
+  "unsupportedStatements": 0,
+  "tables": 9,
+  "columns": 61,
+  "primaryKeys": 9,
+  "foreignKeys": 10,
+  "uniqueIndexes": 5,
+  "ordinaryIndexes": 1,
+  "structuralDifferences": [],
+  "enumOrderDifferences": [
+    {
+      "name": "RequestStatus",
+      "schemaOrder": [
+        "PENDING",
+        "ACCEPTED",
+        "IN_PROGRESS",
+        "REJECTED",
+        "COMPLETED",
+        "CANCELLED"
+      ],
+      "migrationOrder": [
+        "PENDING",
+        "ACCEPTED",
+        "REJECTED",
+        "COMPLETED",
+        "CANCELLED",
+        "IN_PROGRESS"
+      ]
+    }
+  ],
+  "migrationOnlyChecks": {
+    "advertisements_price_nonnegative": {
+      "table": "advertisements",
+      "expression": "(\"price\" >= 0)",
+      "notValid": true
+    },
+    "reviews_rating_range": {
+      "table": "reviews",
+      "expression": "(\"rating\" BETWEEN 1 AND 5)",
+      "notValid": true
+    }
+  },
+  "liveDatabaseVerified": false
+}

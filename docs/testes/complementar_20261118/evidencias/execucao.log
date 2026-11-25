@@ -1,0 +1,19 @@
+CT196 aprovado Notificação ao iniciar solicitação de serviço 14670ms
+CT197 aprovado Persistência do tema escuro após recarregar e navegar 17090ms
+CT198 aprovado inicio 1366x768 light 2714ms
+CT199 aprovado cadastro 1366x768 light 2099ms
+CT200 aprovado login 1366x768 light 2083ms
+CT201 aprovado explorar 1366x768 light 2661ms
+CT202 aprovado perfil 1366x768 light 2100ms
+CT203 aprovado chat 1366x768 light 2065ms
+CT204 aprovado painel 1366x768 light 2381ms
+CT205 aprovado solicitacoes 1366x768 light 2160ms
+CT206 aprovado inicio 1366x768 dark 2418ms
+CT207 aprovado cadastro 1366x768 dark 1865ms
+CT208 aprovado login 1366x768 dark 1975ms
+CT209 aprovado explorar 1366x768 dark 2529ms
+CT210 aprovado perfil 1366x768 dark 2129ms
+CT211 aprovado chat 1366x768 dark 2167ms
+CT212 aprovado painel 1366x768 dark 2355ms
+CT213 aprovado solicitacoes 1366x768 dark 2149ms
+Concluído: 18 casos

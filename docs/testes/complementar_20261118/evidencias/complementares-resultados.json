@@ -1,0 +1,999 @@
+[
+  {
+    "id": "CT196",
+    "area": "RF09",
+    "requirement": "RF09",
+    "title": "Notificação ao iniciar solicitação de serviço",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Abrir prestador e solicitante em contextos independentes; solicitar anúncio pelo formulário; observar sino/lista e frame WebSocket; consultar API/banco; recarregar prestador.",
+    "expected": "Solicitação via UI retorna 201; prestador recebe new_notification e aviso sem reload; registro não lido pertence ao prestador, referencia solicitação/anúncio e permanece após reload; solicitante não recebe aviso de prestador.",
+    "obtained": {
+      "notification": {
+        "id": "5c850b51-e476-4721-afef-0de7ff97db00",
+        "recipientId": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+        "type": "service_request",
+        "message": "Você recebeu uma nova solicitação de serviço para o anúncio \"Monitoria acadêmica complementar RF09\".",
+        "read": false,
+        "metadata": {
+          "advertisementId": "2b75be3f-9107-46d1-a06b-12841d14f526",
+          "serviceRequestId": "2f86a5f0-c96a-4daf-9cf0-dddeaf1e24e2"
+        }
+      },
+      "serviceRequest": {
+        "id": "2f86a5f0-c96a-4daf-9cf0-dddeaf1e24e2",
+        "status": "PENDING"
+      },
+      "websocketReceived": true,
+      "withoutReload": true,
+      "persistedAfterReload": true,
+      "liveShot": "evidencias/capturas/CT196-prestador-recebimento-tempo-real.png"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:01.735Z",
+    "finishedAt": "2026-11-18T18:43:16.404Z",
+    "durationMs": 14669.5068,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT196-prestador-antes.png",
+      "evidencias/capturas/CT196-prestador-recebimento-tempo-real.png",
+      "evidencias/capturas/CT196-solicitante-enviada.png",
+      "evidencias/capturas/CT196-prestador-apos-reload.png"
+    ],
+    "traceRange": {
+      "http": 9,
+      "browser": 0,
+      "socket": 0,
+      "capture": 0
+    }
+  },
+  {
+    "id": "CT197",
+    "area": "RF11",
+    "requirement": "RF11",
+    "title": "Persistência do tema escuro após recarregar e navegar",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Iniciar contexto claro; ativar escuro pela UI; recarregar; navegar por links entre telas e abrir perfil/chat/painel/solicitações com sessão real pré-carregada; recarregar todas.",
+    "expected": "Seleção pelo botão persiste como dark no armazenamento e na classe raiz após reload e navegação SPA/full entre telas públicas e autenticadas.",
+    "obtained": {
+      "states": [
+        {
+          "step": "início após reload",
+          "url": "/",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "cadastro SPA",
+          "url": "/register",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "cadastro reload",
+          "url": "/register",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "login SPA",
+          "url": "/login",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "explorar SPA",
+          "url": "/explore",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "perfil navegação",
+          "url": "/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "perfil reload",
+          "url": "/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "chat navegação",
+          "url": "/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "chat reload",
+          "url": "/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "painel navegação",
+          "url": "/dashboard",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "painel reload",
+          "url": "/dashboard",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "solicitacoes navegação",
+          "url": "/meus-pedidos",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        },
+        {
+          "step": "solicitacoes reload",
+          "url": "/meus-pedidos",
+          "stored": "dark",
+          "classes": "dark",
+          "background": "rgb(10, 10, 10)"
+        }
+      ]
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:16.487Z",
+    "finishedAt": "2026-11-18T18:43:33.577Z",
+    "durationMs": 17089.9729,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT197-escuro-1.png",
+      "evidencias/capturas/CT197-escuro-2.png",
+      "evidencias/capturas/CT197-escuro-3.png",
+      "evidencias/capturas/CT197-escuro-4.png",
+      "evidencias/capturas/CT197-escuro-5.png",
+      "evidencias/capturas/CT197-escuro-6.png",
+      "evidencias/capturas/CT197-escuro-7.png",
+      "evidencias/capturas/CT197-escuro-8.png",
+      "evidencias/capturas/CT197-escuro-9.png",
+      "evidencias/capturas/CT197-escuro-10.png",
+      "evidencias/capturas/CT197-escuro-11.png",
+      "evidencias/capturas/CT197-escuro-12.png",
+      "evidencias/capturas/CT197-escuro-13.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 20,
+      "socket": 1,
+      "capture": 4
+    }
+  },
+  {
+    "id": "CT198",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "inicio 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Encontre e ofereça serviços na comunidade acadêmica.",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 235,
+        "y": 327,
+        "width": 896,
+        "height": 360
+      },
+      "jsErrors": [],
+      "route": "/",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:33.582Z",
+    "finishedAt": "2026-11-18T18:43:36.296Z",
+    "durationMs": 2713.6810999999943,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT198-inicio-1366-light.png",
+      "evidencias/capturas/CT198-inicio-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 109,
+      "socket": 1,
+      "capture": 17
+    }
+  },
+  {
+    "id": "CT199",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "cadastro 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Criar conta",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 492,
+        "y": 708,
+        "width": 382,
+        "height": 60
+      },
+      "jsErrors": [],
+      "route": "/register",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:36.300Z",
+    "finishedAt": "2026-11-18T18:43:38.399Z",
+    "durationMs": 2098.826200000003,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT199-cadastro-1366-light.png",
+      "evidencias/capturas/CT199-cadastro-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 122,
+      "socket": 1,
+      "capture": 19
+    }
+  },
+  {
+    "id": "CT200",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "login 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Entrar na sua conta",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 492,
+        "y": 589,
+        "width": 382,
+        "height": 60
+      },
+      "jsErrors": [],
+      "route": "/login",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:38.402Z",
+    "finishedAt": "2026-11-18T18:43:40.485Z",
+    "durationMs": 2083.2891999999993,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT200-login-1366-light.png",
+      "evidencias/capturas/CT200-login-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 127,
+      "socket": 1,
+      "capture": 21
+    }
+  },
+  {
+    "id": "CT201",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "explorar 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Explorar serviços",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 987,
+        "y": 123,
+        "width": 320,
+        "height": 44
+      },
+      "jsErrors": [],
+      "route": "/explore",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:40.490Z",
+    "finishedAt": "2026-11-18T18:43:43.151Z",
+    "durationMs": 2660.7474,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT201-explorar-1366-light.png",
+      "evidencias/capturas/CT201-explorar-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 132,
+      "socket": 1,
+      "capture": 23
+    }
+  },
+  {
+    "id": "CT202",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "perfil 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Teste Prestador",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 84,
+        "y": 298,
+        "width": 238,
+        "height": 32
+      },
+      "jsErrors": [],
+      "route": "/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:43.154Z",
+    "finishedAt": "2026-11-18T18:43:45.254Z",
+    "durationMs": 2099.9864000000016,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT202-perfil-1366-light.png",
+      "evidencias/capturas/CT202-perfil-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 139,
+      "socket": 1,
+      "capture": 25
+    }
+  },
+  {
+    "id": "CT203",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "chat 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Participantes e mensagens",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 461,
+        "y": 694,
+        "width": 752,
+        "height": 28
+      },
+      "jsErrors": [],
+      "route": "/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:45.258Z",
+    "finishedAt": "2026-11-18T18:43:47.324Z",
+    "durationMs": 2065.354999999996,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT203-chat-1366-light.png",
+      "evidencias/capturas/CT203-chat-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 147,
+      "socket": 1,
+      "capture": 27
+    }
+  },
+  {
+    "id": "CT204",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "painel 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Teste Solicitante",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 59,
+        "y": 141,
+        "width": 188.953125,
+        "height": 32
+      },
+      "jsErrors": [],
+      "route": "/dashboard",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:47.329Z",
+    "finishedAt": "2026-11-18T18:43:49.710Z",
+    "durationMs": 2380.6019000000015,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT204-painel-1366-light.png",
+      "evidencias/capturas/CT204-painel-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 155,
+      "socket": 1,
+      "capture": 29
+    }
+  },
+  {
+    "id": "CT205",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "solicitacoes 1366x768 light",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "light",
+        "stored": "light",
+        "heading": "Minhas solicitações",
+        "bodyBackground": "rgb(248, 250, 251)",
+        "bodyColor": "rgb(20, 28, 46)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 131,
+        "y": 129,
+        "width": 492.71875,
+        "height": 36
+      },
+      "jsErrors": [],
+      "route": "/meus-pedidos",
+      "theme": "light"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:49.720Z",
+    "finishedAt": "2026-11-18T18:43:51.881Z",
+    "durationMs": 2160.164499999999,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT205-solicitacoes-1366-light.png",
+      "evidencias/capturas/CT205-solicitacoes-1366-light-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 162,
+      "socket": 1,
+      "capture": 31
+    }
+  },
+  {
+    "id": "CT206",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "inicio 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Encontre e ofereça serviços na comunidade acadêmica.",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 235,
+        "y": 327,
+        "width": 896,
+        "height": 360
+      },
+      "jsErrors": [],
+      "route": "/",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:51.885Z",
+    "finishedAt": "2026-11-18T18:43:54.303Z",
+    "durationMs": 2417.9627000000037,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT206-inicio-1366-dark.png",
+      "evidencias/capturas/CT206-inicio-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 169,
+      "socket": 1,
+      "capture": 33
+    }
+  },
+  {
+    "id": "CT207",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "cadastro 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Criar conta",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 492,
+        "y": 708,
+        "width": 382,
+        "height": 60
+      },
+      "jsErrors": [],
+      "route": "/register",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:54.307Z",
+    "finishedAt": "2026-11-18T18:43:56.172Z",
+    "durationMs": 1865.093200000003,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT207-cadastro-1366-dark.png",
+      "evidencias/capturas/CT207-cadastro-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 182,
+      "socket": 1,
+      "capture": 35
+    }
+  },
+  {
+    "id": "CT208",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "login 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Entrar na sua conta",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 492,
+        "y": 589,
+        "width": 382,
+        "height": 60
+      },
+      "jsErrors": [],
+      "route": "/login",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:56.176Z",
+    "finishedAt": "2026-11-18T18:43:58.152Z",
+    "durationMs": 1975.4709999999977,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT208-login-1366-dark.png",
+      "evidencias/capturas/CT208-login-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 187,
+      "socket": 1,
+      "capture": 37
+    }
+  },
+  {
+    "id": "CT209",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "explorar 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Explorar serviços",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 987,
+        "y": 123,
+        "width": 320,
+        "height": 44
+      },
+      "jsErrors": [],
+      "route": "/explore",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:43:58.156Z",
+    "finishedAt": "2026-11-18T18:44:00.685Z",
+    "durationMs": 2529.391500000005,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT209-explorar-1366-dark.png",
+      "evidencias/capturas/CT209-explorar-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 192,
+      "socket": 1,
+      "capture": 39
+    }
+  },
+  {
+    "id": "CT210",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "perfil 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Teste Prestador",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 84,
+        "y": 298,
+        "width": 238,
+        "height": 32
+      },
+      "jsErrors": [],
+      "route": "/seller/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:44:00.692Z",
+    "finishedAt": "2026-11-18T18:44:02.821Z",
+    "durationMs": 2129.2904999999955,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT210-perfil-1366-dark.png",
+      "evidencias/capturas/CT210-perfil-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 199,
+      "socket": 1,
+      "capture": 41
+    }
+  },
+  {
+    "id": "CT211",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "chat 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Participantes e mensagens",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 461,
+        "y": 694,
+        "width": 752,
+        "height": 28
+      },
+      "jsErrors": [],
+      "route": "/conversas/dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:44:02.825Z",
+    "finishedAt": "2026-11-18T18:44:04.992Z",
+    "durationMs": 2166.936000000009,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT211-chat-1366-dark.png",
+      "evidencias/capturas/CT211-chat-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 207,
+      "socket": 1,
+      "capture": 43
+    }
+  },
+  {
+    "id": "CT212",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "painel 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Teste Solicitante",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 59,
+        "y": 141,
+        "width": 188.953125,
+        "height": 32
+      },
+      "jsErrors": [],
+      "route": "/dashboard",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:44:04.997Z",
+    "finishedAt": "2026-11-18T18:44:07.352Z",
+    "durationMs": 2354.607600000003,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT212-painel-1366-dark.png",
+      "evidencias/capturas/CT212-painel-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 216,
+      "socket": 1,
+      "capture": 45
+    }
+  },
+  {
+    "id": "CT213",
+    "area": "RNF03",
+    "requirement": "RNF03",
+    "title": "solicitacoes 1366x768 dark",
+    "preconditions": "Chromium real; frontend e backend atuais copiados; PostgreSQL exclusivo; contas fictícias confirmadas na caixa local; viewport 1366 × 768 e DPR 1.",
+    "procedure": "Contexto independente; sessão real pré-carregada somente em perfil/chat/painel/solicitações; abrir rota, medir geometria e cores computadas, verificar controle e capturar.",
+    "expected": "Viewport 1366×768 DPR1; rota e conteúdo específico carregados, tema correto, sem erro JS nem rolagem horizontal; controles principais visíveis ao rolar; compositor do chat dentro da tela. PNG da viewport e da página inteira.",
+    "obtained": {
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1,
+        "scrollWidth": 1366,
+        "bodyWidth": 1366,
+        "theme": "dark",
+        "stored": "dark",
+        "heading": "Minhas solicitações",
+        "bodyBackground": "rgb(10, 10, 10)",
+        "bodyColor": "rgb(237, 242, 247)",
+        "mainVisible": true,
+        "overflow": []
+      },
+      "criticalControl": {
+        "x": 131,
+        "y": 129,
+        "width": 492.71875,
+        "height": 36
+      },
+      "jsErrors": [],
+      "route": "/meus-pedidos",
+      "theme": "dark"
+    },
+    "status": "aprovado",
+    "startedAt": "2026-11-18T18:44:07.359Z",
+    "finishedAt": "2026-11-18T18:44:09.508Z",
+    "durationMs": 2149.4033000000054,
+    "evidence": [
+      "evidencias/http.json",
+      "evidencias/browser.json",
+      "evidencias/socket.json",
+      "evidencias/capturas/CT213-solicitacoes-1366-dark.png",
+      "evidencias/capturas/CT213-solicitacoes-1366-dark-pagina-inteira.png"
+    ],
+    "traceRange": {
+      "http": 12,
+      "browser": 223,
+      "socket": 1,
+      "capture": 47
+    }
+  }
+]

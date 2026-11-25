@@ -1,0 +1,139 @@
+{
+  "generated": "2026-11-18T21:38:55.073Z",
+  "commit": "c865608d7ddc1c6757a4853369e658a4a3f3ce4c",
+  "schemaSHA256": "aaea112a805bafddbbd0b290c6ab120ae9a7673c52a91708260dec785f77114d",
+  "sources": [
+    {
+      "path": "backend/prisma/schema.prisma",
+      "sha256": "aaea112a805bafddbbd0b290c6ab120ae9a7673c52a91708260dec785f77114d"
+    },
+    {
+      "path": "backend/prisma.config.ts",
+      "sha256": "ecd60259a4b2f83a1529a4421dea994b03dee4ba8d50edcdf76492e11f2b6edf"
+    },
+    {
+      "path": "backend/src/http/controllers/users/authenticate.ts",
+      "sha256": "f1bee0dd3976b4146aed1da14e647ebb4239b3dc7b952818c12807902018ff81"
+    },
+    {
+      "path": "backend/src/http/controllers/users/logout.ts",
+      "sha256": "e49fd440378a64264732c115c53984325b82c11f1515fe6ec741b7b242e09a94"
+    },
+    {
+      "path": "backend/src/http/middlewares/verify-jwt.ts",
+      "sha256": "2113fb42c58e5f76c792d6b795d0a626d64db74fc6a10079a053e311f50aa354"
+    },
+    {
+      "path": "backend/src/services/session.ts",
+      "sha256": "1b6cc92445a3eb7f3f0f5e81b55d9376a3888005aa6c2ba3e6b90d4f8b2d86b5"
+    },
+    {
+      "path": "backend/src/services/email-verification.ts",
+      "sha256": "ef97fa455a7e46aae1afe81761aca55c691a6bac2e1c5d86f026b456841789f8"
+    },
+    {
+      "path": "backend/src/services/authenticate.ts",
+      "sha256": "455b4e8c71d5e2246fd3f4cdb0ac87dc7a19548e049d8fa09328548368becc8c"
+    },
+    {
+      "path": "backend/src/services/register.ts",
+      "sha256": "c8b29effb2b395c92029b6070a83927cb4b543bc00b5107df6a870e69370b031"
+    },
+    {
+      "path": "backend/src/server.ts",
+      "sha256": "47781ee90d6647a66ea77a3f92498a0f176a3d2fd2104c720866a9f611b599ec"
+    },
+    {
+      "path": "backend/src/http/controllers/users/routes.ts",
+      "sha256": "1771c82a36ce41fa7f2d5880a219040aa28e8f666f984df04ffab5a04b22e99f"
+    },
+    {
+      "path": "frontend/src/services/auth.service.ts",
+      "sha256": "ceeaee590f81426ae9636ff6b4c3d6b06fc53e394c7920d7b0489c520eb16732"
+    },
+    {
+      "path": "backend/src/http/controllers/reviews/create.ts",
+      "sha256": "9f54683cff862bca8e6a1d0a7f954424a7a1939241715680c5c9c3263442f424"
+    },
+    {
+      "path": "backend/src/services/create-service-request.ts",
+      "sha256": "565ea96878e4df107e005254a5f3792ab0ed877359e64881a3075f63cc060aca"
+    },
+    {
+      "path": "backend/src/services/update-service-request-status.ts",
+      "sha256": "1783dc4e2a9e38c0c775b295e76d93e6d70fbfa12665e34f32adb89851aabb29"
+    }
+  ],
+  "migrations": [
+    {
+      "name": "20250930183940_add_category_to_advertisement",
+      "sha256": "b3e6e88dd29fe4dcc28d63a0d09b9973063a03d06de191e6d4763a0b42834ee6"
+    },
+    {
+      "name": "20250930184250_create_notifications_table",
+      "sha256": "9b3cf4830b99a1f68b24321ea1f06f9b42f17e2c802f50e78b0389eb0aac612f"
+    },
+    {
+      "name": "20251027112057_add_category_model",
+      "sha256": "96698b46991a8da0b99e9a30fc1b223db954b291611fedd0aa5800edafb4ab94"
+    },
+    {
+      "name": "20251027114315_add_user_profile_fields",
+      "sha256": "107ed833612561e4f5b9918958e4814f27599a31ddd5813217232c4a972517ec"
+    },
+    {
+      "name": "20251027125233_add_order_model",
+      "sha256": "ab2f7f3de618a4595c0ad7072c873db643fc64acda07ee1599e639eff3f7b2a0"
+    },
+    {
+      "name": "20251104162704_add_message_to_service_request",
+      "sha256": "581425d5565b70fe06babccf0b32af849d41a4fe06be2da62366822aedff3ba5"
+    },
+    {
+      "name": "20251104164659_make_advertisement_id_optional_in_service_request",
+      "sha256": "dd9a4b8f3fe4add0b8ad9ca591f6e8633670c2d5efcdf5392b1c122c2a75fba1"
+    },
+    {
+      "name": "20251104203307_fix_request_status_enum",
+      "sha256": "122d743a0403e77ad7e0ed9447f5b8826f2fbdbc55612d936eff004dd13c2eec"
+    },
+    {
+      "name": "20251104205515_fix_request_status_enum",
+      "sha256": "88c58390fe8575d1603a40155f19e977a638ae438885a1d02a62aa79b042aff0"
+    },
+    {
+      "name": "20251104215407_add_metadata_to_notification",
+      "sha256": "121da40b74f1ba9c750be8e935fe0de03ae6cf14387e071091f9d4448dc76af8"
+    },
+    {
+      "name": "20251104222854_create_message_model",
+      "sha256": "505681cb7177b61b5279093e996f4d0956b3239a8d2310f8bae8f6fe30d32080"
+    },
+    {
+      "name": "20251106134744_cascade_delete",
+      "sha256": "2652c2c1976b0a7055a58a25c73bf68db108349a272008f852df522977201a48"
+    },
+    {
+      "name": "20251111175343_add_unique_constraint_to_review",
+      "sha256": "ec946d3e5157e5aab4cabffd9faad61b9c3eb827a741f2f185422c269b708eeb"
+    },
+    {
+      "name": "20251111190059_add_avatar_url_to_user",
+      "sha256": "7c7dae2b17c6c55335288d1c64a676cfd1961a5babc3c633ac60e57160e17e21"
+    },
+    {
+      "name": "20260405120000_add_image_to_advertisements",
+      "sha256": "d3f6457bf45e9c03d5059e6d91dc6d4f8e36e9b16594e3cd38078404dcfa56a9"
+    },
+    {
+      "name": "20260406120000_add_public_profile_fields",
+      "sha256": "d289c0ceb9e75d52af845f14ebe686fcbf7cf4bab316afbc5d2acede01239d60"
+    },
+    {
+      "name": "20261118090000_security_sessions_and_constraints",
+      "sha256": "5b34779bcdf414577f495c3cb5d80c2ee1951ebe32c47896cbd0e17a3fb96f6f"
+    }
+  ],
+  "databaseRead": false,
+  "databaseWrite": false
+}

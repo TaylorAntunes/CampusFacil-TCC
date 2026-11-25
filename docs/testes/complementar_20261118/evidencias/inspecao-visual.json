@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-11-18T18:47:10.312Z",
+  "method": "Inspeção pelo assistente das folhas de contato com as 16 viewports e da captura original CT196-prestador-recebimento-tempo-real.png; consulta aos estados e geometria coletados pelo Chromium.",
+  "files": [
+    "evidencias/contato-light.png",
+    "evidencias/contato-dark.png",
+    "evidencias/capturas/CT196-prestador-recebimento-tempo-real.png"
+  ],
+  "findings": [
+    "Sem rolagem horizontal nos critérios geométricos; páginas longas mantêm rolagem vertical.",
+    "Botão de cadastro pode ficar abaixo da primeira dobra; controle alcançável após rolagem.",
+    "Imagens remotas quebradas aparecem por bloqueio explícito de rede do ensaio; não é evidência de indisponibilidade em produção.",
+    "Sem sobreposição impeditiva observada nas 16 viewports; avaliação limitada à resolução e estados capturados."
+  ],
+  "notPerformed": [
+    "Medição WCAG de todos os contrastes",
+    "Inspeção em hardware físico",
+    "Validação de disponibilidade externa"
+  ]
+}

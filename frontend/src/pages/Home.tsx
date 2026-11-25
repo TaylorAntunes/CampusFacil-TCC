@@ -304,7 +304,7 @@ export default function Home() {
                       {
                         icon: ShieldCheck,
                         title: 'Cadastro institucional',
-                        text: 'O cadastro é destinado à comunidade acadêmica do IFCE e exige e-mail institucional com domínio @ifce.edu.br.',
+                        text: 'O cadastro é destinado à comunidade acadêmica do IFCE e exige e-mail institucional com domínio @aluno.ifce.edu.br.',
                       },
                       {
                         icon: Star,

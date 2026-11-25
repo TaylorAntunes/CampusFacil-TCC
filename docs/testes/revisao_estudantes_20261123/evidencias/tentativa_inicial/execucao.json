@@ -1,0 +1,10 @@
+{
+  "startedAt": "2026-11-23T13:49:02.233Z",
+  "finishedAt": "2026-11-23T13:49:22.314Z",
+  "planned": 21,
+  "executed": 21,
+  "approved": 20,
+  "failed": 1,
+  "database": "campusfacil_audit_20261123134821",
+  "productionDatabaseChanged": false
+}

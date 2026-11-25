@@ -1,0 +1,22 @@
+EST001 aprovado Cadastro recusa todos os domínios fora de aluno.ifce.edu.br
+EST002 aprovado Cadastro institucional normaliza maiúsculas e espaços
+EST003 aprovado Token de confirmação inválido e expirado
+EST004 aprovado Reenvio de confirmação institucional
+EST005 aprovado GET /sellers usa apenas campos públicos
+EST006 aprovado GET /sellers/:id e anúncios associados não expõem dados privados
+EST007 aprovado Detalhe público de anúncio não vaza e-mail do autor
+EST008 aprovado Perfil pessoal autenticado preserva e-mail próprio
+EST009 aprovado Avaliação antes de solicitação concluída é negada
+EST010 aprovado Avaliação PENDING é negada
+EST011 aprovado Notificação ao iniciar serviço (RF09 — IN_PROGRESS)
+EST012 aprovado Terceiro não pode iniciar serviço
+EST013 aprovado Avaliação IN_PROGRESS é negada
+EST014 aprovado Avaliação concluída válida e duplicidade
+EST015 aprovado Notas fora de 1–5 e fracionárias são negadas
+EST016 aprovado FK de Notification bloqueia destinatário inexistente
+EST017 aprovado Notification acompanha exclusão do destinatário
+EST018 reprovado Migration recusa registros órfãos sem os apagar
+EST019 aprovado Formulário recusa @ifce.edu.br sem enviar cadastro
+EST020 aprovado Cadastro aluno, confirmação e login pelo navegador
+EST021 aprovado Perfil público renderiza sem precisar de e-mail
+Total 21

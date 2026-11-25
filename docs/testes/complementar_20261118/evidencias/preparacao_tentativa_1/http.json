@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-11-18T18:42:19.012Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 974.4910999999993,
+    "request": {
+      "name": "Teste Prestador",
+      "email": "complementar.1795027338038.Prestador@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  }
+]

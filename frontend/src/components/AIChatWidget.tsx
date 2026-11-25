@@ -37,7 +37,7 @@ const FAQ: { question: string; answer: string }[] = [
   {
     question: '🎓 Quem pode se cadastrar?',
     answer:
-      'O cadastro é destinado à comunidade acadêmica do IFCE e aceita e-mails com o domínio institucional @ifce.edu.br. Não compartilhe sua senha com outras pessoas.',
+      'O cadastro é destinado à comunidade acadêmica do IFCE e aceita e-mails com o domínio institucional @aluno.ifce.edu.br. Não compartilhe sua senha com outras pessoas.',
   },
   {
     question: '💬 Como combinar as condições do serviço?',

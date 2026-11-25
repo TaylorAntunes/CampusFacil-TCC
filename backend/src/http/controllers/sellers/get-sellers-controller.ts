@@ -1,4 +1,4 @@
-import { serializeUserProfile } from '@/utils/serialize-user-profile'
+import { serializePublicSeller } from '@/utils/public-seller-profile'
 import { FastifyRequest, FastifyReply } from 'fastify'
 import { PrismaUsersRepository } from '../../../repositories/prisma/prisma-users-repository'
 
@@ -7,7 +7,6 @@ export async function getSellersController(
   reply: FastifyReply,
 ) {
   const usersRepository = new PrismaUsersRepository()
-  // Aqui você pode filtrar por role, status, etc. Exemplo: role: 'SELLER'
-  const sellers = (await usersRepository.findAllSellers?.()) || []
-  return reply.status(200).send({ sellers: sellers.map(serializeUserProfile) })
+  const sellers = await usersRepository.findAllSellers()
+  return reply.status(200).send({ sellers: sellers.map(serializePublicSeller) })
 }

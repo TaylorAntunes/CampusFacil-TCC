@@ -1,0 +1,213 @@
+[
+  {
+    "time": "2026-11-18T18:43:00.070Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 488.92650000000003,
+    "request": {
+      "name": "Teste Prestador",
+      "email": "complementar.1795027379581.prestador@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:00.111Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 30.456300000000056,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:00.510Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 396.03279999999995,
+    "request": {
+      "email": "complementar.1795027379581.prestador@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:00.532Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 20.505499999999984,
+    "response": {
+      "id": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "name": "Teste Prestador",
+      "email": "complementar.1795027379581.prestador@ifce.edu.br",
+      "email_verified_at": "2026-11-18T18:43:00.087Z",
+      "course": null,
+      "semester": null,
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-18T18:43:00.043Z"
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:01.054Z",
+    "method": "POST",
+    "route": "/users",
+    "status": 201,
+    "durationMs": 519.3967000000002,
+    "request": {
+      "name": "Teste Solicitante",
+      "email": "complementar.1795027380535.solicitante@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "message": "Conta criada. Confirme seu e-mail institucional para entrar.",
+      "requiresEmailVerification": true
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:01.089Z",
+    "method": "POST",
+    "route": "/users/verify-email",
+    "status": 200,
+    "durationMs": 21.55089999999973,
+    "request": {
+      "token": "[OMITIDO]"
+    },
+    "response": {
+      "message": "E-mail confirmado. Você já pode entrar."
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:01.605Z",
+    "method": "POST",
+    "route": "/sessions",
+    "status": 200,
+    "durationMs": 513.7121000000002,
+    "request": {
+      "email": "complementar.1795027380535.solicitante@ifce.edu.br",
+      "password": "[OMITIDO]"
+    },
+    "response": {
+      "token": "[OMITIDO]"
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:01.618Z",
+    "method": "GET",
+    "route": "/me",
+    "status": 200,
+    "durationMs": 10.431100000000242,
+    "response": {
+      "id": "e78c5b94-1194-4407-88bb-f76b3f0656d0",
+      "name": "Teste Solicitante",
+      "email": "complementar.1795027380535.solicitante@ifce.edu.br",
+      "email_verified_at": "2026-11-18T18:43:01.075Z",
+      "course": null,
+      "semester": null,
+      "bio": null,
+      "avatar_url": null,
+      "location": null,
+      "response_time": null,
+      "skills": [],
+      "role": "MEMBER",
+      "created_at": "2026-11-18T18:43:01.021Z"
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:01.725Z",
+    "method": "POST",
+    "route": "/advertisements",
+    "status": 201,
+    "durationMs": 38.841499999999996,
+    "request": {
+      "title": "Monitoria acadêmica complementar RF09",
+      "description": "Exemplo fictício de auxílio acadêmico utilizado apenas na avaliação complementar do TCC.",
+      "price": 20,
+      "availability": "ACTIVE",
+      "categoryId": "70921be9-ad18-4214-8201-cd23b61ab098"
+    },
+    "response": ""
+  },
+  {
+    "time": "2026-11-18T18:43:14.890Z",
+    "method": "GET",
+    "route": "/notifications/user",
+    "status": 200,
+    "durationMs": 14.215000000000146,
+    "response": {
+      "notifications": [
+        {
+          "id": "5c850b51-e476-4721-afef-0de7ff97db00",
+          "recipientId": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "type": "service_request",
+          "message": "Você recebeu uma nova solicitação de serviço para o anúncio \"Monitoria acadêmica complementar RF09\".",
+          "read": false,
+          "createdAt": "2026-11-18T18:43:14.488Z",
+          "metadata": {
+            "advertisementId": "2b75be3f-9107-46d1-a06b-12841d14f526",
+            "serviceRequestId": "2f86a5f0-c96a-4daf-9cf0-dddeaf1e24e2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:14.904Z",
+    "method": "GET",
+    "route": "/notifications/user",
+    "status": 200,
+    "durationMs": 10.603100000000268,
+    "response": {
+      "notifications": []
+    }
+  },
+  {
+    "time": "2026-11-18T18:43:16.483Z",
+    "method": "POST",
+    "route": "/messages",
+    "status": 201,
+    "durationMs": 53.34710000000268,
+    "request": {
+      "recipientId": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+      "content": "Mensagem fictícia para evidência visual RNF03."
+    },
+    "response": {
+      "message": {
+        "id": "2b13e89a-5cd8-4013-b066-0a8bf126f3b8",
+        "content": "Mensagem fictícia para evidência visual RNF03.",
+        "read": false,
+        "createdAt": "2026-11-18T18:43:16.444Z",
+        "senderId": "e78c5b94-1194-4407-88bb-f76b3f0656d0",
+        "receiverId": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+        "sender": {
+          "id": "e78c5b94-1194-4407-88bb-f76b3f0656d0",
+          "name": "Teste Solicitante",
+          "email": "complementar.1795027380535.solicitante@ifce.edu.br",
+          "avatar_url": null
+        },
+        "receiver": {
+          "id": "dc6855ab-4eb8-4a09-a41e-5b18c6706098",
+          "name": "Teste Prestador",
+          "email": "complementar.1795027379581.prestador@ifce.edu.br",
+          "avatar_url": null
+        }
+      }
+    }
+  }
+]

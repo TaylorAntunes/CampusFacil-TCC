@@ -1,0 +1,8 @@
+[
+  {
+    "time": "2026-11-18T18:43:14.498Z",
+    "url": "http://localhost:5274/dashboard",
+    "direction": "received",
+    "payload": "42[\"new_notification\",{\"id\":\"5c850b51-e476-4721-afef-0de7ff97db00\",\"recipientId\":\"dc6855ab-4eb8-4a09-a41e-5b18c6706098\",\"type\":\"service_request\",\"message\":\"Você recebeu uma nova solicitação de serviço para o anúncio \\\"Monitoria acadêmica complementar RF09\\\".\",\"read\":false,\"created_at\":\"2026-11-18T18:43:14.488Z\",\"metadata\":{\"advertisementId\":\"2b75be3f-9107-46d1-a06b-12841d14f526\",\"serviceRequestId\":\"2f86a5f0-c96a-4daf-9cf0-dddeaf1e24e2\"}}]"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "EST018",
+  "title": "Migration recusa registros órfãos sem os apagar",
+  "expected": "Preflight lança exceção; transação e DROP temporário são revertidos",
+  "status": "aprovado",
+  "obtained": {
+    "sqlstate": "P0001",
+    "message": "Existem notificacoes sem usuario destinatario. Revisar os registros antes de aplicar a FK; nenhum registro foi removido.",
+    "rollback": true,
+    "foreignKeyRestored": true
+  },
+  "startedAt": "2026-11-23T13:50:06.253Z",
+  "finishedAt": "2026-11-23T13:50:06.275Z",
+  "durationMs": 22.17409999999998,
+  "traceRange": [
+    48,
+    48
+  ],
+  "attempts": [
+    {
+      "status": "reprovado",
+      "startedAt": "2026-11-23T13:49:15.160Z",
+      "finishedAt": "2026-11-23T13:49:15.163Z",
+      "durationMs": 3.2255999999997584,
+      "obtained": "error: constraint \"notifications_recipientid_fkey\" of relation \"notifications\" does not exist\n    at C:\\Users\\taylor\\Desktop\\CampusFacil\\backend\\node_modules\\pg\\lib\\client.js:631:17\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:40:364\n    at async test (C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:10:219)\n    at async main (C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:40:2)",
+      "classification": "Falha na instrumentação: nome misto da constraint sem aspas; fontes da aplicação e migration não alteradas."
+    }
+  ],
+  "retest": "scripts/retest-preflight.cjs"
+}

@@ -1,0 +1,942 @@
+{
+  "models": [
+    {
+      "name": "User",
+      "table": "users",
+      "declarations": [
+        "@@map(\"users\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@unique"
+        },
+        {
+          "name": "password_hash",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "email_verified_at",
+          "type": "DateTime?",
+          "base": "DateTime",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "verification_token_hash",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": "@unique"
+        },
+        {
+          "name": "verification_expires_at",
+          "type": "DateTime?",
+          "base": "DateTime",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "sessions",
+          "type": "Session[]",
+          "base": "Session",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "course",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "semester",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "bio",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "avatar_url",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "location",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "response_time",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "skills",
+          "type": "String[]",
+          "base": "String",
+          "optional": false,
+          "list": true,
+          "relation": false,
+          "attributes": "@default([])"
+        },
+        {
+          "name": "role",
+          "type": "Role",
+          "base": "Role",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(MEMBER)"
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "advertisements",
+          "type": "Advertisement[]",
+          "base": "Advertisement",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "requests",
+          "type": "ServiceRequest[]",
+          "base": "ServiceRequest",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "reviews",
+          "type": "Review[]",
+          "base": "Review",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "sentMessages",
+          "type": "Message[]",
+          "base": "Message",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": "@relation(\"SentMessages\")"
+        },
+        {
+          "name": "receivedMessages",
+          "type": "Message[]",
+          "base": "Message",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": "@relation(\"ReceivedMessages\")"
+        }
+      ]
+    },
+    {
+      "name": "Advertisement",
+      "table": "advertisements",
+      "declarations": [
+        "@@map(\"advertisements\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "title",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "description",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "price",
+          "type": "Decimal",
+          "base": "Decimal",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "image",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "availability",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "author",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [authorId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "authorId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "requests",
+          "type": "ServiceRequest[]",
+          "base": "ServiceRequest",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "reviews",
+          "type": "Review[]",
+          "base": "Review",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        },
+        {
+          "name": "category",
+          "type": "Category",
+          "base": "Category",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [categoryId], references: [id])"
+        },
+        {
+          "name": "categoryId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        }
+      ]
+    },
+    {
+      "name": "Category",
+      "table": "categories",
+      "declarations": [
+        "@@map(\"categories\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@unique"
+        },
+        {
+          "name": "advertisements",
+          "type": "Advertisement[]",
+          "base": "Advertisement",
+          "optional": false,
+          "list": true,
+          "relation": true,
+          "attributes": ""
+        }
+      ]
+    },
+    {
+      "name": "ServiceRequest",
+      "table": "service_requests",
+      "declarations": [
+        "@@map(\"service_requests\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "status",
+          "type": "RequestStatus",
+          "base": "RequestStatus",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(PENDING)"
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@updatedAt"
+        },
+        {
+          "name": "advertisementId",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "advertisement",
+          "type": "Advertisement?",
+          "base": "Advertisement",
+          "optional": true,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [advertisementId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "requester",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [requesterId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "requesterId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "message",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "order",
+          "type": "Order?",
+          "base": "Order",
+          "optional": true,
+          "list": false,
+          "relation": true,
+          "attributes": ""
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "table": "orders",
+      "declarations": [
+        "@@map(\"orders\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "createdAt",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "updatedAt",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@updatedAt"
+        },
+        {
+          "name": "serviceRequest",
+          "type": "ServiceRequest",
+          "base": "ServiceRequest",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [serviceRequestId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "serviceRequestId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@unique"
+        }
+      ]
+    },
+    {
+      "name": "Review",
+      "table": "reviews",
+      "declarations": [
+        "@@unique([reviewerId, advertisementId])",
+        "@@map(\"reviews\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "rating",
+          "type": "Int",
+          "base": "Int",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "comment",
+          "type": "String?",
+          "base": "String",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "advertisement",
+          "type": "Advertisement",
+          "base": "Advertisement",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [advertisementId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "advertisementId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "reviewer",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [reviewerId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "reviewerId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        }
+      ]
+    },
+    {
+      "name": "Notification",
+      "table": "notifications",
+      "declarations": [
+        "@@map(\"notifications\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "recipientId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "type",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "message",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "read",
+          "type": "Boolean",
+          "base": "Boolean",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(false)"
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "metadata",
+          "type": "Json?",
+          "base": "Json",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        }
+      ]
+    },
+    {
+      "name": "Message",
+      "table": "messages",
+      "declarations": [
+        "@@map(\"messages\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "senderId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "receiverId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "content",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "read",
+          "type": "Boolean",
+          "base": "Boolean",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(false)"
+        },
+        {
+          "name": "createdAt",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@default(now())"
+        },
+        {
+          "name": "sender",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(\"SentMessages\", fields: [senderId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "receiver",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(\"ReceivedMessages\", fields: [receiverId], references: [id], onDelete: Cascade)"
+        }
+      ]
+    },
+    {
+      "name": "Session",
+      "table": "sessions",
+      "declarations": [
+        "@@index([userId])",
+        "@@map(\"sessions\")"
+      ],
+      "fields": [
+        {
+          "name": "id",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": "@id @default(uuid())"
+        },
+        {
+          "name": "userId",
+          "type": "String",
+          "base": "String",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "user",
+          "type": "User",
+          "base": "User",
+          "optional": false,
+          "list": false,
+          "relation": true,
+          "attributes": "@relation(fields: [userId], references: [id], onDelete: Cascade)"
+        },
+        {
+          "name": "expiresAt",
+          "type": "DateTime",
+          "base": "DateTime",
+          "optional": false,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        },
+        {
+          "name": "revokedAt",
+          "type": "DateTime?",
+          "base": "DateTime",
+          "optional": true,
+          "list": false,
+          "relation": false,
+          "attributes": ""
+        }
+      ]
+    }
+  ],
+  "enums": {
+    "Role": [
+      "ADMIN",
+      "MEMBER"
+    ],
+    "RequestStatus": [
+      "PENDING",
+      "ACCEPTED",
+      "IN_PROGRESS",
+      "REJECTED",
+      "COMPLETED",
+      "CANCELLED"
+    ]
+  },
+  "relations": [
+    {
+      "parent": "User",
+      "child": "Advertisement",
+      "field": "author",
+      "fk": "authorId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "Category",
+      "child": "Advertisement",
+      "field": "category",
+      "fk": "categoryId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Restrict",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "Advertisement",
+      "child": "ServiceRequest",
+      "field": "advertisement",
+      "fk": "advertisementId",
+      "ref": "id",
+      "optional": true,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "User",
+      "child": "ServiceRequest",
+      "field": "requester",
+      "fk": "requesterId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "ServiceRequest",
+      "child": "Order",
+      "field": "serviceRequest",
+      "fk": "serviceRequestId",
+      "ref": "id",
+      "optional": false,
+      "unique": true,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "Advertisement",
+      "child": "Review",
+      "field": "advertisement",
+      "fk": "advertisementId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "User",
+      "child": "Review",
+      "field": "reviewer",
+      "fk": "reviewerId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "User",
+      "child": "Message",
+      "field": "sender",
+      "fk": "senderId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "User",
+      "child": "Message",
+      "field": "receiver",
+      "fk": "receiverId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    },
+    {
+      "parent": "User",
+      "child": "Session",
+      "field": "user",
+      "fk": "userId",
+      "ref": "id",
+      "optional": false,
+      "unique": false,
+      "onDelete": "Cascade",
+      "onUpdate": "Cascade (padrão, confirmado nas migrations)"
+    }
+  ]
+}

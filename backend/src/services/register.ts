@@ -24,7 +24,7 @@ export class RegisterService {
   }: RegisterServiceRequest): Promise<RegisterServiceResponse> {
     email = email.trim().toLowerCase()
 
-    if (!/^[^\s@]+@ifce\.edu\.br$/i.test(email)) {
+    if (!/^[^\s@]+@aluno\.ifce\.edu\.br$/i.test(email)) {
       throw new InstitutionalEmailRequiredError()
     }
 

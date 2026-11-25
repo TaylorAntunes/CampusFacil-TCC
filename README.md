@@ -2,7 +2,7 @@
 
 Plataforma de serviços internos da comunidade acadêmica do IFCE, desenvolvida como projeto de TCC. Permite divulgar habilidades, consultar serviços, acompanhar solicitações, trocar mensagens e registrar avaliações.
 
-O cadastro exige endereço com domínio exato @ifce.edu.br e confirmação de e-mail. Em desenvolvimento, os links de confirmação são gravados em uma caixa de saída local; isso não representa entrega em uma caixa institucional real.
+O cadastro exige endereço com domínio exato @aluno.ifce.edu.br e confirmação de e-mail. Em desenvolvimento, os links de confirmação são gravados em uma caixa de saída local; isso não representa entrega em uma caixa institucional real. A mudança de domínio vale para novos cadastros; não reescreve e-mails de contas existentes.
 
 ## Tecnologias
 
@@ -72,9 +72,14 @@ npm.cmd run build
 
 ## Testes e documentação do TCC
 
-Relatórios e evidências reais em [docs/testes](docs/testes/RELATORIO_TESTES.md). Os comandos de reprodução estão em [README_REPRODUCAO.md](docs/testes/README_REPRODUCAO.md), e os cenários em [CASOS_DE_TESTE.md](docs/testes/CASOS_DE_TESTE.md).
+O [índice de documentação técnica](docs/README.md) identifica as versões e os resultados de cada rodada. A estrutura atual está em [schema.prisma](backend/prisma/schema.prisma), com o histórico em [prisma/migrations](backend/prisma/migrations).
 
-Em 18/11/2026, a rodada documentada executou 195 casos, todos aprovados, em ambiente local isolado. Esses resultados não certificam segurança absoluta, acessibilidade ou desempenho na Internet; consulte os limites dos relatórios.
+- [Revisão de 23/11/2026](docs/testes/revisao_estudantes_20261123/RELATORIO_REVISAO.md): 21 testes aprovados após o reteste de instrumentação documentado; cadastro com domínio aluno.ifce.edu.br, proteção de perfis públicos, início de serviço e FK de notificações. A migration foi aplicada somente no banco isolado de testes.
+- [Complementação de 18/11/2026](docs/testes/complementar_20261118/RELATORIO_CONSOLIDADO.md): 18 testes complementares de notificação de criação, persistência do tema e responsividade em 1366 × 768.
+- [Rodada de 195 testes de 18/11/2026](docs/testes/RELATORIO_TESTES.md): resultados históricos, preservados com suas evidências. Os comandos originais estão em [README_REPRODUCAO.md](docs/testes/README_REPRODUCAO.md).
+- [Modelo de banco documentado em 18/11/2026](docs/modelo-banco-tcc/RELATORIO_BANCO.md): análise histórica anterior à FK de notificações. Para representar o estado atual, prevalece o schema do backend.
+
+Essas rodadas não equivalem a uma única reexecução completa da versão atual nem certificam segurança absoluta, acessibilidade ou desempenho na Internet. Os botões Google foram removidos em 23/11/2026, com checagem TypeScript e build do frontend aprovados; os relatórios anteriores preservam o estado testado em suas respectivas datas.
 
 Dependências, credenciais, bancos de teste, links de confirmação, uploads e cópias privadas não fazem parte deste repositório. Os relatórios usam dados fictícios. Os dados de demonstração do banco local não são distribuídos com o código.
 

@@ -341,7 +341,7 @@ function ServiceDetail() {
                   </div>
                   <div>
                     <div className="text-sm text-muted-foreground">Contato</div>
-                    <div className="font-bold mt-1">{seller.email ?? 'Não informado'}</div>
+                    <div className="font-bold mt-1">Conversas da plataforma</div>
                   </div>
                   <div>
                     <div className="text-sm text-muted-foreground">Membro desde</div>

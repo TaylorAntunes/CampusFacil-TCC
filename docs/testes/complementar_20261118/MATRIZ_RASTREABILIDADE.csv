@@ -1,0 +1,4 @@
+﻿"Requisito","Escopo verificado","Testes","Resultado","Evidências"
+"RF09","Recebimento da notificação ao iniciar solicitação de serviço","CT196","aprovado","evidencias/complementares-resultados.json; evidencias/capturas/"
+"RF11","Persistência do tema escuro ao recarregar e navegar","CT197","aprovado","evidencias/complementares-resultados.json; evidencias/capturas/"
+"RNF03","Oito páginas em 1366 × 768, temas claro e escuro","CT198; CT199; CT200; CT201; CT202; CT203; CT204; CT205; CT206; CT207; CT208; CT209; CT210; CT211; CT212; CT213","aprovado","evidencias/complementares-resultados.json; evidencias/capturas/"

@@ -18,7 +18,6 @@ export class PrismaAdvertisementsRepository
           select: {
             id: true,
             name: true,
-            email: true,
             avatar_url: true,
             bio: true,
             created_at: true,

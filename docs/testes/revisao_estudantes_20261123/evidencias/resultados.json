@@ -1,0 +1,358 @@
+[
+  {
+    "id": "EST001",
+    "title": "Cadastro recusa todos os domínios fora de aluno.ifce.edu.br",
+    "expected": "HTTP 400 e nenhum registro criado para ifce.edu.br, subdomínio, domínio concatenado e externo",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:02.647Z",
+    "finishedAt": "2026-11-23T13:49:02.782Z",
+    "durationMs": 135.2826,
+    "traceRange": [
+      0,
+      5
+    ]
+  },
+  {
+    "id": "EST002",
+    "title": "Cadastro institucional normaliza maiúsculas e espaços",
+    "expected": "201; e-mail normalizado; login pendente 403; confirmação 200; login 200; replay 400",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:02.785Z",
+    "finishedAt": "2026-11-23T13:49:04.015Z",
+    "durationMs": 1230.802,
+    "traceRange": [
+      5,
+      10
+    ]
+  },
+  {
+    "id": "EST003",
+    "title": "Token de confirmação inválido e expirado",
+    "expected": "400 em ambos; conta expirada permanece não verificada",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:04.017Z",
+    "finishedAt": "2026-11-23T13:49:04.713Z",
+    "durationMs": 695.7851999999998,
+    "traceRange": [
+      10,
+      14
+    ]
+  },
+  {
+    "id": "EST004",
+    "title": "Reenvio de confirmação institucional",
+    "expected": "Reenvio retorna 200 e novo link confirma a conta",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:04.715Z",
+    "finishedAt": "2026-11-23T13:49:05.094Z",
+    "durationMs": 379.1432,
+    "traceRange": [
+      14,
+      17
+    ]
+  },
+  {
+    "id": "EST005",
+    "title": "GET /sellers usa apenas campos públicos",
+    "expected": "200; allowlist exata e ausência recursiva de e-mail, hashes, verificação e dados acadêmicos privados",
+    "status": "aprovado",
+    "obtained": {
+      "fields": [
+        "id",
+        "name",
+        "avatar_url",
+        "bio",
+        "location",
+        "response_time",
+        "skills",
+        "created_at"
+      ]
+    },
+    "startedAt": "2026-11-23T13:49:07.200Z",
+    "finishedAt": "2026-11-23T13:49:07.215Z",
+    "durationMs": 14.61369999999988,
+    "traceRange": [
+      30,
+      31
+    ]
+  },
+  {
+    "id": "EST006",
+    "title": "GET /sellers/:id e anúncios associados não expõem dados privados",
+    "expected": "200; dados públicos e ausência recursiva dos campos restritos",
+    "status": "aprovado",
+    "obtained": {
+      "fields": [
+        "id",
+        "name",
+        "avatar_url",
+        "bio",
+        "location",
+        "response_time",
+        "skills",
+        "created_at"
+      ]
+    },
+    "startedAt": "2026-11-23T13:49:07.217Z",
+    "finishedAt": "2026-11-23T13:49:07.249Z",
+    "durationMs": 31.73820000000069,
+    "traceRange": [
+      31,
+      32
+    ]
+  },
+  {
+    "id": "EST007",
+    "title": "Detalhe público de anúncio não vaza e-mail do autor",
+    "expected": "200 e nenhuma propriedade privada no JSON público",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:07.251Z",
+    "finishedAt": "2026-11-23T13:49:07.264Z",
+    "durationMs": 13.117299999999886,
+    "traceRange": [
+      32,
+      33
+    ]
+  },
+  {
+    "id": "EST008",
+    "title": "Perfil pessoal autenticado preserva e-mail próprio",
+    "expected": "GET /me 200, email próprio presente; segredos de autenticação ausentes",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:07.266Z",
+    "finishedAt": "2026-11-23T13:49:07.274Z",
+    "durationMs": 8.20890000000054,
+    "traceRange": [
+      33,
+      34
+    ]
+  },
+  {
+    "id": "EST009",
+    "title": "Avaliação antes de solicitação concluída é negada",
+    "expected": "403 para terceiro sem solicitação e para autor do próprio anúncio",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:07.276Z",
+    "finishedAt": "2026-11-23T13:49:07.299Z",
+    "durationMs": 23.273400000000038,
+    "traceRange": [
+      34,
+      36
+    ]
+  },
+  {
+    "id": "EST010",
+    "title": "Avaliação PENDING é negada",
+    "expected": "403 enquanto solicitação não foi concluída",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:07.332Z",
+    "finishedAt": "2026-11-23T13:49:07.344Z",
+    "durationMs": 12.506900000000314,
+    "traceRange": [
+      37,
+      38
+    ]
+  },
+  {
+    "id": "EST011",
+    "title": "Notificação ao iniciar serviço (RF09 — IN_PROGRESS)",
+    "expected": "Após ACCEPTED, mudança pelo solicitante para IN_PROGRESS retorna 200, emite service_request_started ao prestador, persiste metadata e é visível no sino; não envia evento de início a terceiro",
+    "status": "aprovado",
+    "obtained": {
+      "event": {
+        "id": "1631b97e-f43c-47b5-9309-35cdffa07464",
+        "recipientId": "3ccfe529-0138-4976-8058-0a02822d6844",
+        "type": "service_request_started",
+        "message": "O cliente confirmou e iniciou o pedido para \"Monitoria para estudantes mwtbnmop\".",
+        "read": false,
+        "created_at": "2026-11-23T13:49:13.086Z",
+        "metadata": {
+          "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "serviceRequestId": "3a438451-c9f0-486f-a532-1fca14495e27"
+        }
+      },
+      "persisted": {
+        "type": "service_request_started",
+        "read": false,
+        "metadata": {
+          "advertisementId": "61ce46d8-ac64-4795-b650-59f6bae71ab2",
+          "serviceRequestId": "3a438451-c9f0-486f-a532-1fca14495e27"
+        }
+      },
+      "thirdReceived": 0
+    },
+    "startedAt": "2026-11-23T13:49:07.346Z",
+    "finishedAt": "2026-11-23T13:49:14.948Z",
+    "durationMs": 7602.1431999999995,
+    "traceRange": [
+      38,
+      40
+    ]
+  },
+  {
+    "id": "EST012",
+    "title": "Terceiro não pode iniciar serviço",
+    "expected": "403 para ator alheio; nenhuma notificação nova",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:14.951Z",
+    "finishedAt": "2026-11-23T13:49:14.975Z",
+    "durationMs": 23.96060000000034,
+    "traceRange": [
+      40,
+      41
+    ]
+  },
+  {
+    "id": "EST013",
+    "title": "Avaliação IN_PROGRESS é negada",
+    "expected": "403 até COMPLETED",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:14.977Z",
+    "finishedAt": "2026-11-23T13:49:14.990Z",
+    "durationMs": 12.346999999999753,
+    "traceRange": [
+      41,
+      42
+    ]
+  },
+  {
+    "id": "EST014",
+    "title": "Avaliação concluída válida e duplicidade",
+    "expected": "COMPLETED 200; avaliação 201; duplicada 409",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:14.992Z",
+    "finishedAt": "2026-11-23T13:49:15.104Z",
+    "durationMs": 112.20050000000083,
+    "traceRange": [
+      42,
+      45
+    ]
+  },
+  {
+    "id": "EST015",
+    "title": "Notas fora de 1–5 e fracionárias são negadas",
+    "expected": "HTTP 400 para 0, 6 e 2.5",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:15.107Z",
+    "finishedAt": "2026-11-23T13:49:15.140Z",
+    "durationMs": 33.260700000000725,
+    "traceRange": [
+      45,
+      48
+    ]
+  },
+  {
+    "id": "EST016",
+    "title": "FK de Notification bloqueia destinatário inexistente",
+    "expected": "INSERT SQL retorna SQLSTATE 23503; transação revertida",
+    "status": "aprovado",
+    "obtained": {
+      "code": "23503"
+    },
+    "startedAt": "2026-11-23T13:49:15.142Z",
+    "finishedAt": "2026-11-23T13:49:15.146Z",
+    "durationMs": 3.5804000000007363,
+    "traceRange": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "EST017",
+    "title": "Notification acompanha exclusão do destinatário",
+    "expected": "Usuário e aviso fictícios dentro de transação; DELETE cascata remove aviso; ROLLBACK ao final",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:15.148Z",
+    "finishedAt": "2026-11-23T13:49:15.157Z",
+    "durationMs": 8.753499999998894,
+    "traceRange": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "EST018",
+    "title": "Migration recusa registros órfãos sem os apagar",
+    "expected": "Preflight lança exceção; transação e DROP temporário são revertidos",
+    "status": "aprovado",
+    "obtained": {
+      "sqlstate": "P0001",
+      "message": "Existem notificacoes sem usuario destinatario. Revisar os registros antes de aplicar a FK; nenhum registro foi removido.",
+      "rollback": true,
+      "foreignKeyRestored": true
+    },
+    "startedAt": "2026-11-23T13:50:06.253Z",
+    "finishedAt": "2026-11-23T13:50:06.275Z",
+    "durationMs": 22.17409999999998,
+    "traceRange": [
+      48,
+      48
+    ],
+    "attempts": [
+      {
+        "status": "reprovado",
+        "startedAt": "2026-11-23T13:49:15.160Z",
+        "finishedAt": "2026-11-23T13:49:15.163Z",
+        "durationMs": 3.2255999999997584,
+        "obtained": "error: constraint \"notifications_recipientid_fkey\" of relation \"notifications\" does not exist\n    at C:\\Users\\taylor\\Desktop\\CampusFacil\\backend\\node_modules\\pg\\lib\\client.js:631:17\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:40:364\n    at async test (C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:10:219)\n    at async main (C:\\Users\\taylor\\Desktop\\CampusFacil\\docs\\testes\\revisao_estudantes_20261123\\scripts\\regression.cjs:40:2)",
+        "classification": "Falha na instrumentação: nome misto da constraint sem aspas; fontes da aplicação e migration não alteradas."
+      }
+    ],
+    "retest": "scripts/retest-preflight.cjs"
+  },
+  {
+    "id": "EST019",
+    "title": "Formulário recusa @ifce.edu.br sem enviar cadastro",
+    "expected": "Mensagem de domínio na interface; sem POST /users",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:15.166Z",
+    "finishedAt": "2026-11-23T13:49:16.610Z",
+    "durationMs": 1443.8745999999992,
+    "traceRange": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "EST020",
+    "title": "Cadastro aluno, confirmação e login pelo navegador",
+    "expected": "Formulário 201, link local confirmado, login redireciona ao painel",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:16.613Z",
+    "finishedAt": "2026-11-23T13:49:20.455Z",
+    "durationMs": 3841.618199999999,
+    "traceRange": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "EST021",
+    "title": "Perfil público renderiza sem precisar de e-mail",
+    "expected": "Nome e serviço visíveis; perfil não apresenta email privado",
+    "status": "aprovado",
+    "obtained": "Asserções satisfeitas",
+    "startedAt": "2026-11-23T13:49:20.458Z",
+    "finishedAt": "2026-11-23T13:49:22.310Z",
+    "durationMs": 1852.2700000000004,
+    "traceRange": [
+      48,
+      48
+    ]
+  }
+]

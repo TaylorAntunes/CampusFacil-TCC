@@ -1,0 +1,30 @@
+{
+  "generated": "2026-11-18T21:42:12.012Z",
+  "exactSchemaCopy": true,
+  "sourceHashesUnchanged": true,
+  "migrationHashesUnchanged": true,
+  "models": 9,
+  "scalarFields": 61,
+  "relations": 10,
+  "mermaidUniqueEntities": 9,
+  "mermaidDeclarations": 9,
+  "svgNodes": [
+    "User",
+    "Advertisement",
+    "Category",
+    "ServiceRequest",
+    "Order",
+    "Review",
+    "Notification",
+    "Message",
+    "Session"
+  ],
+  "png": {
+    "width": 2480,
+    "height": 3508
+  },
+  "visualReview": "Inspeção da figura A4 renderizada: nove caixas sem duplicação, tabelas legíveis, atributos dentro das caixas, título e legenda presentes. U1 explicado; Notification isolada; duas relações distintas User–Message.",
+  "databaseQueriesExecuted": 0,
+  "databaseChanges": 0,
+  "applicationChanges": 0
+}
