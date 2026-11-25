@@ -4,6 +4,9 @@
 
 ## Código e estrutura atuais
 
+- [Documentação explicativa](DOCUMENTACAO_EXPLICATIVA.md): propósito, funcionalidades, regras e limites do sistema.
+- [Arquitetura](ARQUITETURA.md): componentes, camadas, persistência e autenticação.
+- [API](API.md): rotas HTTP, autorização e eventos Socket.IO.
 - [README do projeto](../README.md): instalação, execução e limitações da demonstração.
 - [Schema Prisma do backend](../backend/prisma/schema.prisma): fonte principal do modelo atual. Inclui `Session`, `User.notifications`, `Notification.recipient` e índice de destinatário.
 - [Migrations Prisma](../backend/prisma/migrations): 18 migrations no repositório; a última acrescenta a FK de notificações, interrompendo caso existam destinatários órfãos.
