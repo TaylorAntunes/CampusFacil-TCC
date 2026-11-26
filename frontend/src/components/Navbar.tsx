@@ -50,6 +50,12 @@ const NOTIF_ICON: Record<NotificationType, { icon: ElementType; cls: string }> =
   promo: { icon: Megaphone, cls: 'bg-orange-400/10 text-orange-400' },
 };
 
+const SERVICE_NOTIFICATION_TITLES: Record<string, string> = {
+  service_request: 'Nova solicitação de serviço',
+  service_request_accepted: 'Solicitação aceita',
+  service_request_started: 'Serviço iniciado',
+};
+
 function NotificationDropdown() {
   const [open, setOpen] = useState(false);
   const [notifs, setNotifs] = useState<BackendNotification[]>([]);
@@ -165,7 +171,7 @@ function NotificationDropdown() {
         });
         return {
           id: notif.id,
-          title: notif.metadata?.title ?? 'Nova atualização',
+          title: SERVICE_NOTIFICATION_TITLES[notif.type] ?? notif.metadata?.title ?? 'Nova atualização',
           body: notif.message,
           time: formattedTime,
           type,

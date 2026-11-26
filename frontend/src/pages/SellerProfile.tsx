@@ -726,7 +726,7 @@ export default function SellerProfile() {
                     T. de resposta
                   </span>
                   <span className="truncate font-semibold">
-                    {seller.response_time?.trim() || 'Nao informado'}
+                    {seller.response_time?.trim() || 'Não informado'}
                   </span>
                 </div>
               </div>
