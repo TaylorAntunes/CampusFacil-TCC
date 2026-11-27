@@ -210,6 +210,12 @@ export function RegisterPage() {
             <p className="text-sm text-muted-foreground">Cadastro destinado à comunidade acadêmica do IFCE, com e-mail institucional @aluno.ifce.edu.br.</p>
           </div>
 
+          {authError && !successMessage && (
+            <div role="alert" className="mb-4 px-4 py-3 rounded-xl bg-destructive/10 border border-destructive/20 text-destructive text-sm font-medium">
+              {authError}
+            </div>
+          )}
+
           {successMessage && (
             <motion.div
               initial={{ opacity: 0, scale: 0.97 }}

@@ -3,9 +3,9 @@
     "id": "AUTH-WAIT-01",
     "criteria": "Requisição sem resposta termina em até 65 segundos, mostra orientação e reabilita o botão.",
     "status": "APROVADO",
-    "durationMs": 64972,
+    "durationMs": 64749,
     "evidence": {
-      "elapsedMs": 60202,
+      "elapsedMs": 60153,
       "buttonEnabled": true,
       "simulatedApi": true,
       "noDatabaseWrites": true
@@ -15,9 +15,9 @@
     "id": "AUTH-WAIT-02",
     "criteria": "Requisição sem resposta termina em até 65 segundos, mostra orientação e reabilita o botão.",
     "status": "APROVADO",
-    "durationMs": 64975,
+    "durationMs": 64883,
     "evidence": {
-      "elapsedMs": 60282,
+      "elapsedMs": 60280,
       "buttonEnabled": true,
       "simulatedApi": true,
       "noDatabaseWrites": true
@@ -27,7 +27,7 @@
     "id": "AUTH-WAIT-03",
     "criteria": "Erro 503 de confirmação é exibido e botão reabilitado.",
     "status": "APROVADO",
-    "durationMs": 1306,
+    "durationMs": 1741,
     "evidence": {
       "buttonEnabled": true,
       "simulatedApi": true,
@@ -38,7 +38,7 @@
     "id": "AUTH-WAIT-04",
     "criteria": "Erro 503 de confirmação é exibido e botão reabilitado.",
     "status": "APROVADO",
-    "durationMs": 1269,
+    "durationMs": 1840,
     "evidence": {
       "buttonEnabled": true,
       "simulatedApi": true,
