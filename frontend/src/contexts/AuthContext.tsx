@@ -8,7 +8,7 @@ interface AuthContextType {
   error: string | null;
   isAuthenticated: boolean;
   login: (email: string, password: string) => Promise<void>;
-  register: (name: string, email: string, password: string, phone?: string) => Promise<void>;
+  register: (name: string, email: string, password: string, phone?: string) => Promise<boolean>;
   logout: () => Promise<void>;
   clearError: () => void;
   updateUser: (user: User) => void;
@@ -67,9 +67,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setIsLoading(true);
     setError(null);
     try {
-      await authService.register({ name, email, password, phone });
+      const requiresEmailVerification = await authService.register({ name, email, password, phone });
       setUser(null);
       setIsAuthenticated(false);
+      return requiresEmailVerification;
     } catch (err: any) {
       const message = getApiErrorMessage(err, 'Erro ao se registrar');
       setError(message);

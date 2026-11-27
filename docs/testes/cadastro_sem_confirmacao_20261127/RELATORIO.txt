@@ -1,0 +1,11 @@
+Cadastro temporário sem confirmação — 27/11/2026
+
+Solicitação: permitir cadastro e login sem confirmação, mantendo domínio exato @aluno.ifce.edu.br obrigatório no cadastro. EMAIL_VERIFICATION_REQUIRED=false é o padrão; true reativa o fluxo anterior. E-mails não foram marcados como confirmados. Nenhuma alteração de schema ou migration.
+
+Validação local: typecheck e build de frontend e backend aprovados. POLICY-01 a 06 aprovados com controladores/serviços reais e repositório/sessões/envio em memória: cadastro sem SMTP, normalização, domínio exato, login pendente, sessão válida, senha incorreta, duplicidade, expiração/revogação e reativação. DOMAIN-UI-01 a 03 aprovados em Chromium com API simulada: redirecionamento ao login no modo temporário, confirmação no modo reativado e rejeição de @ifce.edu.br antes de enviar cadastro. Resultados e captura em evidencias.
+
+Limite: integração com PostgreSQL local não executada porque Docker permaneceu indisponível. A tentativa de iniciar o ambiente isolado encerrou sem executar os casos. Os testes locais acima usam memória/simulação e não comprovam persistência no banco. A validação do Render será registrada separadamente após o deploy, com uma conta técnica fictícia e sem envio de e-mail.
+
+Reprodução: Node e dependências do projeto. Scripts utilizam o caminho Windows do projeto e Playwright instalado em docs/testes. Executar policy.cjs diretamente. Para interface.cjs, iniciar frontend na porta 5276 com VITE_API_URL=http://127.0.0.1:4436/api; a API é interceptada no teste e não precisa estar ligada. Evidências são gravadas em outputs/Cadastro-Sem-Confirmacao-2026-11-27 relativo à pasta do script.
+
+Consequência declarada: validar o domínio informado não comprova titularidade da caixa institucional. A confirmação pode ser reativada com SMTP e EMAIL_VERIFICATION_REQUIRED=true, reiniciando a API.

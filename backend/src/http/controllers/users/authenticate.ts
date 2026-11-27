@@ -1,4 +1,5 @@
 import { prisma } from '@/lib/prisma'
+import { env } from '@/env'
 import { sendVerificationEmail } from '@/services/email-verification'
 import { FastifyRequest, FastifyReply } from 'fastify'
 import { z } from 'zod'
@@ -26,7 +27,7 @@ export async function authenticate(
       password,
     })
 
-    if (!user.email_verified_at) {
+    if (env.EMAIL_VERIFICATION_REQUIRED === 'true' && !user.email_verified_at) {
       await sendVerificationEmail(user.id)
       return reply.status(403).send({ code: 'EMAIL_NOT_VERIFIED', message: 'Confirme seu e-mail institucional antes de entrar.' })
     }

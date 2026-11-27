@@ -2,7 +2,7 @@
 
 Plataforma de serviços internos da comunidade acadêmica do IFCE, desenvolvida como projeto de TCC. Permite divulgar habilidades, consultar serviços, acompanhar solicitações, trocar mensagens e registrar avaliações.
 
-O cadastro exige endereço com domínio exato @aluno.ifce.edu.br e confirmação de e-mail. Em desenvolvimento, os links de confirmação são gravados em uma caixa de saída local; isso não representa entrega em uma caixa institucional real. A mudança de domínio vale para novos cadastros; não reescreve e-mails de contas existentes.
+O cadastro exige endereço com domínio exato @aluno.ifce.edu.br. Temporariamente, a confirmação de e-mail está desativada (`EMAIL_VERIFICATION_REQUIRED=false`, valor padrão), permitindo entrar com e-mail e senha após o cadastro, inclusive em contas pendentes já criadas. Essa validação verifica apenas o domínio informado; não comprova a titularidade da caixa institucional. O sistema não marca esses e-mails como confirmados. A mudança de domínio vale para novos cadastros; não reescreve e-mails de contas existentes.
 
 ## Tecnologias
 
@@ -57,7 +57,7 @@ Acesse http://localhost:5173. O frontend usa a API em http://localhost:3333/api.
 
 ### Confirmação de e-mail em desenvolvimento
 
-Abra o link verificationUrl do arquivo gerado em backend/.local-mail/. O link expira em 30 minutos e só pode ser usado uma vez. A pasta é privada e não deve ser publicada. Veja [EMAIL_LOCAL.md](backend/EMAIL_LOCAL.md) para SMTP e produção.
+Para reativar a confirmação, configure `EMAIL_VERIFICATION_REQUIRED=true` e reinicie a API. Com `EMAIL_DELIVERY=local`, abra o link verificationUrl do arquivo gerado em backend/.local-mail/. O link expira em 30 minutos e só pode ser usado uma vez. A pasta é privada e não deve ser publicada. Em produção, configure SMTP antes de reativar a exigência. Veja [EMAIL_LOCAL.md](backend/EMAIL_LOCAL.md).
 
 ## Compilar e verificar tipos
 
@@ -87,4 +87,4 @@ Dependências, credenciais, bancos de teste, links de confirmação, uploads e c
 
 **Demonstração:** https://campusfacil-tcc.onrender.com/ — **API:** https://campusfacil-tcc-api.onrender.com/api/categories
 
-Consulte [PUBLICACAO_RENDER.md](docs/PUBLICACAO_RENDER.md) e o `render.yaml` para a configuração dos serviços gratuitos. Sem SMTP configurado, a demonstração não confirma novos cadastros. O PostgreSQL Free expira em 30 dias e os uploads da API Free não são persistentes.
+Consulte [PUBLICACAO_RENDER.md](docs/PUBLICACAO_RENDER.md) e o `render.yaml` para a configuração dos serviços gratuitos. A demonstração permite cadastro e login sem confirmação de e-mail enquanto `EMAIL_VERIFICATION_REQUIRED=false`; SMTP só é necessário ao reativar a confirmação. O PostgreSQL Free expira em 30 dias e os uploads da API Free não são persistentes.

@@ -1,4 +1,5 @@
 import { userNameSchema } from '@/utils/user-name-schema'
+import { env } from '@/env'
 import { sendVerificationEmail } from '@/services/email-verification'
 import { FastifyRequest, FastifyReply } from 'fastify'
 import { z } from 'zod'
@@ -25,7 +26,7 @@ export async function register(request: FastifyRequest, reply: FastifyReply) {
       email,
       password,
     })
-    await sendVerificationEmail(user.id)
+    if (env.EMAIL_VERIFICATION_REQUIRED === 'true') await sendVerificationEmail(user.id)
   } catch (err) {
     if (err instanceof InstitutionalEmailRequiredError) {
       return reply.status(400).send({ message: err.message })
@@ -38,5 +39,6 @@ export async function register(request: FastifyRequest, reply: FastifyReply) {
     throw err
   }
 
-  return reply.status(201).send({ message: 'Conta criada. Confirme seu e-mail institucional para entrar.', requiresEmailVerification: true })
+  const requiresEmailVerification = env.EMAIL_VERIFICATION_REQUIRED === 'true'
+  return reply.status(201).send({ message: requiresEmailVerification ? 'Conta criada. Confirme seu e-mail institucional para entrar.' : 'Conta criada. Você já pode entrar.', requiresEmailVerification })
 }

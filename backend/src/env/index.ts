@@ -3,6 +3,7 @@ import { z } from 'zod'
 
 const envSchema = z.object({
   NODE_ENV: z.enum(['dev', 'test', 'production']).default('dev'),
+  EMAIL_VERIFICATION_REQUIRED: z.enum(['true', 'false']).default('false'),
   JWT_SECRET: z.string(),
   CORS_ORIGIN: z.string().url().default('http://localhost:5173'),
   PORT: z.coerce.number().default(3333),

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "DOMAIN-UI-01",
+    "status": "APROVADO",
+    "durationMs": 16363,
+    "requiresEmailVerification": false,
+    "redirect": "/login",
+    "simulatedApi": true
+  },
+  {
+    "id": "DOMAIN-UI-02",
+    "status": "APROVADO",
+    "durationMs": 2930,
+    "requiresEmailVerification": true,
+    "redirect": "/verify-email",
+    "simulatedApi": true
+  },
+  {
+    "id": "DOMAIN-UI-03",
+    "status": "APROVADO",
+    "criteria": "Frontend rejeita @ifce.edu.br sem enviar cadastro.",
+    "posts": 0
+  }
+]

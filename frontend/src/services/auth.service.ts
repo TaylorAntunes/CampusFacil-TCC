@@ -55,9 +55,9 @@ export const authService = {
     return { token, user };
   },
 
-  async register(data: RegisterRequest): Promise<void> {
-    await api.post('/users', data);
-    // A sessão só é criada após a confirmação do e-mail institucional.
+  async register(data: RegisterRequest): Promise<boolean> {
+    const response = await api.post('/users', data);
+    return response.data.requiresEmailVerification !== false;
   },
 
   async logout(): Promise<void> {

@@ -169,11 +169,14 @@ export function RegisterPage() {
     if (!validate()) return;
     setIsSubmitting(true);
     try {
-      await register(name, email.trim(), password);
-      addToast('success', 'Conta criada. Confirme seu e-mail institucional para entrar.');
-      setSuccessMessage('Conta criada. Confirme seu e-mail institucional para entrar.');
+      const requiresEmailVerification = await register(name, email.trim(), password);
+      const message = requiresEmailVerification
+        ? 'Conta criada. Confirme seu e-mail institucional para entrar.'
+        : 'Conta criada. Entre com seu e-mail e senha.';
+      addToast('success', message);
+      setSuccessMessage(message);
       setTimeout(() => {
-        navigate('/verify-email?email=' + encodeURIComponent(email.trim()));
+        navigate(requiresEmailVerification ? '/verify-email?email=' + encodeURIComponent(email.trim()) : '/login');
       }, 1200);
     } catch (err: any) {
       const errorMsg = getApiErrorMessage(err, 'Erro ao se registrar');

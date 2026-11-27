@@ -1,0 +1,42 @@
+{
+  "storage": "Repositório em memória; controladores/serviços reais transpilados, Prisma e envio substituídos.",
+  "productionDataChanged": false,
+  "results": [
+    {
+      "id": "POLICY-01",
+      "criteria": "Cadastro sem confirmação não chama envio, retorna 201 e não preenche email_verified_at.",
+      "status": "APROVADO",
+      "durationMs": 334
+    },
+    {
+      "id": "POLICY-02",
+      "criteria": "Cadastro rejeita Gmail, @ifce.edu.br e domínios com prefixos/sufixos adicionais.",
+      "status": "APROVADO",
+      "durationMs": 4
+    },
+    {
+      "id": "POLICY-03",
+      "criteria": "Login de conta pendente cria sessão e valida acesso sem chamar SMTP.",
+      "status": "APROVADO",
+      "durationMs": 310
+    },
+    {
+      "id": "POLICY-04",
+      "criteria": "Senha incorreta e cadastro duplicado continuam rejeitados.",
+      "status": "APROVADO",
+      "durationMs": 620
+    },
+    {
+      "id": "POLICY-05",
+      "criteria": "Sessões revogadas, expiradas e sem identificador continuam rejeitadas.",
+      "status": "APROVADO",
+      "durationMs": 0
+    },
+    {
+      "id": "POLICY-06",
+      "criteria": "Reativar configuração exige confirmação no cadastro, login e sessão.",
+      "status": "APROVADO",
+      "durationMs": 617
+    }
+  ]
+}

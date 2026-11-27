@@ -1,5 +1,11 @@
 # Publicação para demonstração no Render
 
+## Modo temporário desde 27/11/2026
+
+Por solicitação do responsável, a confirmação de e-mail está temporariamente desativada. `EMAIL_VERIFICATION_REQUIRED=false` é o padrão da API e o valor do blueprint. O cadastro continua restrito ao domínio exato `@aluno.ifce.edu.br`; após cadastrar, o usuário entra com e-mail e senha. Contas pendentes também podem entrar, sem que `email_verified_at` seja preenchido artificialmente. A restrição de domínio não comprova a titularidade do endereço informado.
+
+Para voltar a exigir confirmação, configure SMTP e `EMAIL_VERIFICATION_REQUIRED=true`, reinicie a API e valide a entrega institucional. As observações abaixo sobre bloqueio sem SMTP descrevem a publicação original de 18/11; esse bloqueio só se aplica com a confirmação ativada.
+
 Esta configuração conserva o frontend React/Vite, o backend Fastify/Socket.IO e o PostgreSQL. Não copie o `.env`, a caixa de e-mails local ou o banco de desenvolvimento para o GitHub.
 
 ## Demonstração publicada em 18/11/2026
