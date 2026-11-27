@@ -1,0 +1,69 @@
+[
+  {
+    "id": "AUTH-WAIT-01",
+    "criteria": "Requisição sem resposta termina em até 65 segundos, mostra orientação e reabilita o botão.",
+    "status": "APROVADO",
+    "durationMs": 64972,
+    "evidence": {
+      "elapsedMs": 60202,
+      "buttonEnabled": true,
+      "simulatedApi": true,
+      "noDatabaseWrites": true
+    }
+  },
+  {
+    "id": "AUTH-WAIT-02",
+    "criteria": "Requisição sem resposta termina em até 65 segundos, mostra orientação e reabilita o botão.",
+    "status": "APROVADO",
+    "durationMs": 64975,
+    "evidence": {
+      "elapsedMs": 60282,
+      "buttonEnabled": true,
+      "simulatedApi": true,
+      "noDatabaseWrites": true
+    }
+  },
+  {
+    "id": "AUTH-WAIT-03",
+    "criteria": "Erro 503 de confirmação é exibido e botão reabilitado.",
+    "status": "APROVADO",
+    "durationMs": 1306,
+    "evidence": {
+      "buttonEnabled": true,
+      "simulatedApi": true,
+      "noDatabaseWrites": true
+    }
+  },
+  {
+    "id": "AUTH-WAIT-04",
+    "criteria": "Erro 503 de confirmação é exibido e botão reabilitado.",
+    "status": "APROVADO",
+    "durationMs": 1269,
+    "evidence": {
+      "buttonEnabled": true,
+      "simulatedApi": true,
+      "noDatabaseWrites": true
+    }
+  },
+  {
+    "id": "AUTH-WAIT-05",
+    "criteria": "SMTP ausente retorna 503 imediatamente sem gerar token.",
+    "status": "APROVADO",
+    "durationMs": 1,
+    "evidence": {
+      "noRealDatabase": true
+    }
+  },
+  {
+    "id": "AUTH-WAIT-06",
+    "criteria": "SMTP sem saudação termina em aproximadamente 10 segundos e invalida o token.",
+    "status": "APROVADO",
+    "durationMs": 10011,
+    "evidence": {
+      "elapsedMs": 10008,
+      "noRealDatabase": true,
+      "localSmtpOnly": true,
+      "tokenCleared": true
+    }
+  }
+]

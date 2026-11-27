@@ -25,7 +25,7 @@ export async function sendVerificationEmail(userId: string) {
       await fs.mkdir(outbox, { recursive: true })
       await fs.writeFile(path.join(outbox, randomUUID() + '.json'), JSON.stringify({ to: user.email, subject: 'Confirme seu e-mail — CampusFácil', text, verificationUrl: url, createdAt: new Date().toISOString() }, null, 2), { mode: 0o600 })
     } else {
-      const transport = nodemailer.createTransport({ host: process.env.SMTP_HOST, port: Number(process.env.SMTP_PORT || 587), secure: process.env.SMTP_SECURE === 'true', auth: process.env.SMTP_USER ? { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD } : undefined })
+      const transport = nodemailer.createTransport({ host: process.env.SMTP_HOST, port: Number(process.env.SMTP_PORT || 587), secure: process.env.SMTP_SECURE === 'true', connectionTimeout: 10_000, greetingTimeout: 10_000, socketTimeout: 15_000, auth: process.env.SMTP_USER ? { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD } : undefined })
       await transport.sendMail({ from: process.env.SMTP_FROM, to: user.email, subject: 'Confirme seu e-mail — CampusFácil', text })
     }
   } catch {

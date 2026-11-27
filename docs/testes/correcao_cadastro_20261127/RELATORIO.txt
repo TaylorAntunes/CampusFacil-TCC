@@ -1,0 +1,12 @@
+Correção do carregamento de cadastro e login — 27/11/2026
+
+Problemas confirmados no código: Axios sem limite de espera; SMTP sem limites explícitos; handler global ocultava a mensagem controlada de HttpError 503.
+Render: endpoints públicos responderam HTTP 200. Ausência das variáveis SMTP confirmada no painel. Não se comprovou a causa exata da tentativa do usuário; os testes reproduzem separadamente a API sem resposta e a indisponibilidade de e-mail.
+
+Alterações: timeout HTTP de 60s, mensagens de timeout/conexão consistentes no formulário e contexto, preservação de mensagens HttpError, limites SMTP de conexão/saudação de 10s e inatividade de 15s. Confirmação institucional mantida.
+
+Validação: typecheck e build de frontend/backend aprovados. AUTH-WAIT-01 a 06 aprovados, com duração e critérios em evidencias/resultados.json. Quatro capturas de interface inclusas. API simulada e repositório em memória; nenhum cadastro ou mensagem enviado a pessoas reais; banco de produção não modificado pelos testes.
+
+Reprodução em Windows: Node.js e dependências do projeto instalados. Em um terminal, definir VITE_API_URL=http://127.0.0.1:4434/api e iniciar frontend na porta 5275. Em outro, executar node docs/testes/correcao_cadastro_20261127/scripts/regression.cjs. O script usa Playwright em docs/testes e browsers em docs/testes/runtime/browsers. Evidências são gravadas em outputs/Correcao-Cadastro-2026-11-27 relativo à pasta do script. Testes levam cerca de 80 segundos e não usam credenciais reais.
+
+Limite: testes de timeout são simulados e não comprovam entrega de e-mail. Configurar SMTP e validar confirmação com caixa institucional real permanece necessário.

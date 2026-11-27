@@ -1,6 +1,7 @@
 import { z } from 'zod'
 import { Prisma } from '@prisma/client'
 import { validSession } from './services/session'
+import { HttpError } from './services/errors/http-error'
 import fastify from 'fastify'
 import { env } from './env'
 import { advertisementsRoutes } from './http/controllers/advertisements/routes'
@@ -26,6 +27,7 @@ const app = fastify({
 })
 
 app.setErrorHandler((error, request, reply) => {
+  if (error instanceof HttpError) return reply.status(error.statusCode).send({ message: error.message })
   if (error instanceof z.ZodError) return reply.status(400).send({ message: 'Dados inválidos.', issues: error.flatten() })
   if (error instanceof Prisma.PrismaClientKnownRequestError) {
     if (error.code === 'P2002') return reply.status(409).send({ message: 'Este registro já existe.' })

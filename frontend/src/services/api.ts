@@ -31,7 +31,22 @@ export function resolveApiAssetUrl(path?: unknown): string | undefined {
 export const api: AxiosInstance = axios.create({
   baseURL: API_BASE_URL,
   withCredentials: true,
+  timeout: 60_000,
 });
+
+export function getApiErrorMessage(error: unknown, fallback: string): string {
+  if (axios.isAxiosError(error)) {
+    const message = error.response?.data?.message;
+    if (typeof message === 'string' && message.trim()) return message;
+    if (error.code === 'ECONNABORTED' || error.code === 'ETIMEDOUT') {
+      return 'O servidor demorou a responder. Aguarde alguns instantes e tente novamente.';
+    }
+    if (error.code === 'ERR_NETWORK') {
+      return 'Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente.';
+    }
+  }
+  return fallback;
+}
 
 // Interceptor para adicionar token JWT
 api.interceptors.request.use((config) => {

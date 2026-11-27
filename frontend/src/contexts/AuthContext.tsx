@@ -1,5 +1,6 @@
 import React, { createContext, useState, useCallback, ReactNode, useEffect } from 'react';
 import { authService, User } from '../services/auth.service';
+import { getApiErrorMessage } from '../services/api';
 
 interface AuthContextType {
   user: User | null;
@@ -53,7 +54,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(response.user || null);
       setIsAuthenticated(true);
     } catch (err: any) {
-      const message = err.response?.data?.message || 'Erro ao fazer login';
+      const message = getApiErrorMessage(err, 'Erro ao fazer login');
       setError(message);
       setIsAuthenticated(false);
       throw err;
@@ -70,7 +71,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(null);
       setIsAuthenticated(false);
     } catch (err: any) {
-      const message = err.response?.data?.message || 'Erro ao se registrar';
+      const message = getApiErrorMessage(err, 'Erro ao se registrar');
       setError(message);
       setIsAuthenticated(false);
       throw err;

@@ -6,6 +6,7 @@ import { NeonButton } from '@/components/NeonButton';
 import { cn } from '@/lib/utils';
 import { useAuth } from '../contexts/AuthContext';
 import { useToast } from '../contexts/ToastContext';
+import { getApiErrorMessage } from '../services/api';
 
 interface FieldErrors {
   name?: string;
@@ -175,7 +176,7 @@ export function RegisterPage() {
         navigate('/verify-email?email=' + encodeURIComponent(email.trim()));
       }, 1200);
     } catch (err: any) {
-      const errorMsg = err?.response?.data?.message || authError || 'Erro ao se registrar';
+      const errorMsg = getApiErrorMessage(err, 'Erro ao se registrar');
       addToast('error', errorMsg);
       setSuccessMessage('');
     } finally {

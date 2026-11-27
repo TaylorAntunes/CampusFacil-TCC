@@ -6,6 +6,7 @@ import { NeonButton } from '@/components/NeonButton';
 import { cn } from '@/lib/utils';
 import { useAuth } from '../contexts/AuthContext';
 import { useToast } from '../contexts/ToastContext';
+import { getApiErrorMessage } from '../services/api';
 
 interface FieldError {
   email?: string;
@@ -121,7 +122,7 @@ export function LoginPage() {
         navigate('/dashboard');
       }, 1200);
     } catch (err: any) {
-      const errorMsg = err?.response?.data?.message || authError || 'Erro ao fazer login';
+      const errorMsg = getApiErrorMessage(err, 'Erro ao fazer login');
       addToast('error', errorMsg);
       setSuccessMessage('');
     } finally {
