@@ -1,0 +1,113 @@
+{
+  "database": "campusfacil_audit_20261126140006",
+  "productionDataChanged": false,
+  "results": [
+    {
+      "id": "DOMAIN-ONLY-01",
+      "criteria": "Cadastro padrão sem confirmação retorna 201 sem depender de SMTP e preserva email_verified_at nulo.",
+      "status": "APROVADO",
+      "durationMs": 451,
+      "evidence": {
+        "httpStatus": 201,
+        "requiresEmailVerification": false,
+        "emailVerifiedAt": null
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-02",
+      "criteria": "Backend rejeita domínios diferentes e sufixos fraudulentos.",
+      "status": "APROVADO",
+      "durationMs": 17,
+      "evidence": {
+        "statuses": [
+          {
+            "domain": "gmail.com",
+            "status": 400
+          },
+          {
+            "domain": "ifce.edu.br",
+            "status": 400
+          },
+          {
+            "domain": "aluno.ifce.edu.br.exemplo.com",
+            "status": 400
+          },
+          {
+            "domain": "sub.aluno.ifce.edu.br",
+            "status": 400
+          }
+        ]
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-03",
+      "criteria": "Login com conta não confirmada cria sessão válida e permite acessar /me e painel.",
+      "status": "APROVADO",
+      "durationMs": 429,
+      "evidence": {
+        "login": 200,
+        "profile": 200,
+        "dashboard": 200
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-04",
+      "criteria": "Senha incorreta continua rejeitada e cadastro duplicado retorna 409.",
+      "status": "APROVADO",
+      "durationMs": 677,
+      "evidence": {
+        "incorrectPassword": 400,
+        "duplicate": 409
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-05",
+      "criteria": "Conta pendente criada quando confirmação estava ativa consegue entrar após desativá-la.",
+      "status": "APROVADO",
+      "durationMs": 724,
+      "evidence": {
+        "before": 503,
+        "loginAfterDisabled": 200
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-06",
+      "criteria": "Reativar confirmação volta a bloquear conta/sessão não confirmadas.",
+      "status": "APROVADO",
+      "durationMs": 352,
+      "evidence": {
+        "unverifiedLoginBlocked": true,
+        "unverifiedSessionBlocked": true
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-07",
+      "criteria": "Logout continua revogando sessões sem confirmação.",
+      "status": "APROVADO",
+      "durationMs": 23,
+      "evidence": {
+        "logout": 204,
+        "revokedSession": 401
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-08",
+      "criteria": "Interface cadastra, redireciona ao login e entra no painel sem tela de confirmação.",
+      "status": "APROVADO",
+      "durationMs": 5192,
+      "evidence": {
+        "redirectAfterRegister": "/login",
+        "redirectAfterLogin": "/dashboard"
+      }
+    },
+    {
+      "id": "DOMAIN-ONLY-09",
+      "criteria": "Formulário rejeita @ifce.edu.br antes de enviar requisição.",
+      "status": "APROVADO",
+      "durationMs": 1687,
+      "evidence": {
+        "submissions": 0
+      }
+    }
+  ]
+}
