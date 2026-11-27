@@ -1,0 +1,86 @@
+{
+  "testedAt": "2026-11-27T21:53:54.819Z",
+  "status": "APROVADO",
+  "environment": "Render real",
+  "account": {
+    "name": "Validação técnica (perfil fictício)",
+    "email": "validacao.tecnica.cd8879efd5a8@aluno.ifce.edu.br",
+    "created": true,
+    "purpose": "Única conta técnica fictícia para validar a solicitação; nenhuma mensagem de e-mail enviada."
+  },
+  "requiresEmailVerification": false,
+  "trace": [
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 464
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 269
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 632
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 201,
+      "durationMs": 2353
+    },
+    {
+      "method": "POST",
+      "route": "/sessions",
+      "status": 200,
+      "durationMs": 2313
+    },
+    {
+      "method": "GET",
+      "route": "/me",
+      "status": 200,
+      "durationMs": 329
+    },
+    {
+      "method": "GET",
+      "route": "/dashboard/stats",
+      "status": 200,
+      "durationMs": 501
+    },
+    {
+      "method": "GET",
+      "route": "/notifications/user",
+      "status": 200,
+      "durationMs": 268
+    },
+    {
+      "method": "POST",
+      "route": "/sessions",
+      "status": 400,
+      "durationMs": 2298
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 409,
+      "durationMs": 2391
+    },
+    {
+      "method": "POST",
+      "route": "/sessions/logout",
+      "status": 204,
+      "durationMs": 263
+    },
+    {
+      "method": "GET",
+      "route": "/me",
+      "status": 401,
+      "durationMs": 744
+    }
+  ]
+}

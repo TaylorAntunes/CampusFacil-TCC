@@ -1,13 +1,13 @@
 # API do CampusFácil
 
-Referência das rotas declaradas em backend/src/http/controllers e registradas por [server.ts](../backend/src/server.ts), conferida em **25/11/2026**. Esta é documentação do código atual, não um relatório de disponibilidade da hospedagem nem uma especificação OpenAPI gerada.
+Referência das rotas declaradas em backend/src/http/controllers e registradas por [server.ts](../backend/src/server.ts), conferida em **27/11/2026**. Esta é documentação do código atual, não um relatório de disponibilidade da hospedagem nem uma especificação OpenAPI gerada.
 
 ## Convenções e autenticação
 
 - Base local: **http://localhost:3333/api**. Os caminhos nas tabelas já incluem /api.
 - JSON usa Content-Type: application/json. Os uploads utilizam multipart/form-data.
 - Rotas marcadas **Sim** exigem JWT, normalmente em Authorization: Bearer <JWT_DE_ACESSO>. O valor entre sinais é um placeholder, não uma credencial distribuída.
-- JWT de acesso contém sub=User.id e sid=Session.id. A sessão precisa pertencer ao usuário, não estar revogada, não estar expirada e ter usuário com e-mail confirmado.
+- JWT de acesso contém sub=User.id e sid=Session.id. A sessão precisa pertencer ao usuário, não estar revogada e não estar expirada. E-mail confirmado só é exigido quando EMAIL_VERIFICATION_REQUIRED=true; o padrão temporário é false.
 - IDs gerados são UUIDs armazenados como String/TEXT; as validações concretas de cada parâmetro variam conforme o controller.
 - Datas são serializadas pelo backend; há campos created_at/updated_at no modelo e DTOs com createdAt. Não assumir uma convenção única para todas as respostas.
 
@@ -36,11 +36,11 @@ POST /users valida name com trim, mínimo 3 e máximo 120 caracteres; password e
 }
 ```
 
-O endereço é ilustrativo e não representa uma caixa real fornecida para testes. O cadastro retorna 201 com message e requiresEmailVerification=true. Domínio inválido retorna 400; duplicidade de e-mail, 409. Se o envio falhar após criar o usuário, o fluxo pode retornar erro de envio com conta ainda pendente; o cliente deve oferecer o reenvio, não presumir rollback da criação.
+O endereço é ilustrativo e não representa uma caixa real fornecida para testes. O cadastro retorna 201 com message e requiresEmailVerification=false no modo temporário padrão: não envia confirmação e permite login com e-mail e senha. O domínio exato @aluno.ifce.edu.br continua obrigatório. Com EMAIL_VERIFICATION_REQUIRED=true, a resposta exige confirmação e o fluxo de envio é executado. Domínio inválido retorna 400; duplicidade de e-mail, 409. Com confirmação ativada, se o envio falhar após criar o usuário, a conta permanece pendente; não se deve presumir rollback da criação.
 
 POST /users/verify-email exige token com 64 caracteres hexadecimais minúsculos. Retorna 200 e message na confirmação; token inválido, expirado ou reutilizado é rejeitado. O serviço armazena somente SHA-256 do token e prazo de 30 minutos. O reenvio responde 200 com mensagem genérica; não confirma a existência de uma conta e pode respeitar o intervalo aplicado pelo serviço de envio.
 
-POST /sessions retorna 200 com token. Credenciais incorretas retornam 400; conta sem e-mail verificado recebe 403 com code=EMAIL_NOT_VERIFIED quando o fluxo de envio permite chegar a essa resposta. O servidor também emite cookie refreshToken. Não existe rota de refresh/renovação implementada. Logout retorna 204.
+POST /sessions retorna 200 com token. Credenciais incorretas retornam 400. No modo temporário, contas pendentes também podem entrar. Apenas com EMAIL_VERIFICATION_REQUIRED=true, conta sem e-mail verificado recebe 403 com code=EMAIL_NOT_VERIFIED quando o fluxo de envio permite chegar a essa resposta. O servidor também emite cookie refreshToken. Não existe rota de refresh/renovação implementada. Logout retorna 204.
 
 PUT /me aceita name, course, semester, bio, avatar_url, location, response_time e skills (lista de strings). Não aceita alteração de e-mail, role ou senha nesse schema. /me preserva dados próprios e remove hashes de senha/confirmacão e expiração do token de confirmação. Upload aceita PNG/JPEG/WebP por assinatura e tipo, até 10 MB; pode retornar 400 ou 413 para arquivo inválido/excessivo.
 

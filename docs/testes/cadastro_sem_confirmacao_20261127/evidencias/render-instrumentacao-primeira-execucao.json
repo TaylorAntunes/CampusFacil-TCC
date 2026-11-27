@@ -1,0 +1,68 @@
+{
+  "testedAt": "2026-11-27T21:52:41.312Z",
+  "status": "REPROVADO",
+  "accountCreated": true,
+  "error": "Unexpected end of JSON input",
+  "trace": [
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 459
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 274
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 400,
+      "durationMs": 361
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 201,
+      "durationMs": 2814
+    },
+    {
+      "method": "POST",
+      "route": "/sessions",
+      "status": 200,
+      "durationMs": 2392
+    },
+    {
+      "method": "GET",
+      "route": "/me",
+      "status": 200,
+      "durationMs": 686
+    },
+    {
+      "method": "GET",
+      "route": "/dashboard/stats",
+      "status": 200,
+      "durationMs": 316
+    },
+    {
+      "method": "GET",
+      "route": "/notifications/user",
+      "status": 200,
+      "durationMs": 276
+    },
+    {
+      "method": "POST",
+      "route": "/sessions",
+      "status": 400,
+      "durationMs": 2326
+    },
+    {
+      "method": "POST",
+      "route": "/users",
+      "status": 409,
+      "durationMs": 2407
+    }
+  ]
+}

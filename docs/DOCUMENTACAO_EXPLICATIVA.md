@@ -1,6 +1,6 @@
 # Documentação explicativa do CampusFácil
 
-Documentação do código disponível no repositório, conferida em **25/11/2026**. O CampusFácil reúne serviços internos da comunidade acadêmica do IFCE: divulgação de habilidades, consulta a anúncios, solicitações, mensagens e avaliações. A plataforma registra os estados das solicitações; não processa pagamentos nem certifica qualidade dos serviços.
+Documentação do código disponível no repositório, conferida em **27/11/2026**. O CampusFácil reúne serviços internos da comunidade acadêmica do IFCE: divulgação de habilidades, consulta a anúncios, solicitações, mensagens e avaliações. A plataforma registra os estados das solicitações; não processa pagamentos nem certifica qualidade dos serviços.
 
 ## Organização da documentação
 
@@ -16,9 +16,11 @@ Os documentos descrevem o código, não garantem que a instância hospedada já 
 
 Novos cadastros exigem domínio exato **@aluno.ifce.edu.br**. O serviço normaliza o endereço para minúsculas e remove espaços externos. Não aceita @ifce.edu.br nem subdomínios adicionais. A regra de domínio está no serviço de cadastro; não é uma restrição CHECK do PostgreSQL.
 
-O usuário confirma o endereço por um link de uso único, válido por 30 minutos. O banco guarda o hash SHA-256 do token de confirmação, sua expiração e a data de verificação em User. O valor original do token não é armazenado em Session. Em desenvolvimento, os links são gravados em uma caixa de saída local privada; isso não comprova recebimento em uma caixa institucional. Em produção, o serviço exige configuração SMTP e proíbe entrega local.
+A confirmação está temporariamente desativada por padrão (EMAIL_VERIFICATION_REQUIRED=false): o usuário pode entrar após cadastrar e-mail e senha, e contas pendentes também podem entrar. O filtro confere somente o domínio informado; não comprova titularidade da caixa institucional nem marca o endereço como verificado. Para reativar, configure EMAIL_VERIFICATION_REQUIRED=true e SMTP em produção.
 
-O login compara a senha com o hash bcrypt e exige e-mail confirmado. Cria uma Session com duração de 24 horas e emite JWT com identificadores de usuário e sessão. Rotas protegidas validam o JWT e a sessão persistida. Logout revoga a sessão corrente e desconecta suas conexões Socket.IO. As contas anteriores não têm o e-mail reescrito pela mudança de domínio de cadastro.
+Com a confirmação ativada, o usuário confirma o endereço por um link de uso único, válido por 30 minutos. O banco guarda o hash SHA-256 do token de confirmação, sua expiração e a data de verificação em User. O valor original do token não é armazenado em Session. Em desenvolvimento, os links são gravados em uma caixa de saída local privada; isso não comprova recebimento em uma caixa institucional. Em produção, o envio exige SMTP e proíbe entrega local.
+
+O login compara a senha com o hash bcrypt; só exige e-mail confirmado quando EMAIL_VERIFICATION_REQUIRED=true. Cria uma Session com duração de 24 horas e emite JWT com identificadores de usuário e sessão. Rotas protegidas validam o JWT e a sessão persistida, aplicando a mesma configuração de confirmação. Logout revoga a sessão corrente e desconecta suas conexões Socket.IO. As contas anteriores não têm o e-mail reescrito pela mudança de domínio de cadastro.
 
 As telas não oferecem login ou cadastro Google. Não há integração OAuth implementada.
 

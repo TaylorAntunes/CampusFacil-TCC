@@ -1,6 +1,6 @@
 # Arquitetura do CampusFácil
 
-Descrição da implementação disponível no repositório em **25/11/2026**. O sistema é uma aplicação web com frontend separado, API Node.js e PostgreSQL. HTTP e Socket.IO compartilham o servidor do backend. Não há arquitetura de microsserviços ou fila de mensagens implementada.
+Descrição da implementação disponível no repositório em **27/11/2026**. O sistema é uma aplicação web com frontend separado, API Node.js e PostgreSQL. HTTP e Socket.IO compartilham o servidor do backend. Não há arquitetura de microsserviços ou fila de mensagens implementada.
 
 ## Visão de componentes
 
@@ -69,10 +69,15 @@ sequenceDiagram
   participant A as API
   participant D as PostgreSQL
   N->>A: Cadastro com domínio aluno.ifce.edu.br
-  A->>D: User com hash de senha e token de confirmação em hash
-  A-->>N: Exige confirmação por link
-  N->>A: Confirma token recebido
-  A->>D: Define email_verified_at e limpa token/prazo
+  A->>D: User com hash de senha
+  alt EMAIL_VERIFICATION_REQUIRED=true
+    A->>D: Token de confirmação em hash e expiração
+    A-->>N: Exige confirmação por link
+    N->>A: Confirma token recebido
+    A->>D: Define email_verified_at e limpa token/prazo
+  else false (padrão temporário)
+    A-->>N: Conta criada; pode entrar com e-mail e senha
+  end
   N->>A: Login com e-mail e senha
   A->>D: Cria Session com expiresAt em 24h
   A-->>N: JWT contendo sub e sid
@@ -81,7 +86,7 @@ sequenceDiagram
   A-->>N: Resposta autorizada ou rejeição
 ```
 
-Session possui id, userId, expiresAt e revokedAt. A tabela não guarda o JWT. validSession exige sid, correspondência com sub, ausência de revogação, expiração futura e usuário verificado. Logout define revokedAt, limpa o cookie refreshToken e desconecta a sala da sessão.
+Session possui id, userId, expiresAt e revokedAt. A tabela não guarda o JWT. validSession exige sid, correspondência com sub, ausência de revogação e expiração futura. Usuário verificado só é exigido com EMAIL_VERIFICATION_REQUIRED=true; o padrão temporário false permite contas pendentes sem marcar seu e-mail como confirmado. Logout define revokedAt, limpa o cookie refreshToken e desconecta a sala da sessão.
 
 O cookie refreshToken é httpOnly, SameSite=lax e secure em produção, mas não há fluxo de renovação implementado. A validação de Socket.IO ocorre no handshake; não foi encontrado temporizador que encerre automaticamente uma conexão já aberta no instante de expiração da sessão. Logout realiza desconexão explícita.
 
