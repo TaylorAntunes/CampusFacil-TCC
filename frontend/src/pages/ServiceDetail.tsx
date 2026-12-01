@@ -54,7 +54,7 @@ function ServiceDetail() {
       return 'Aguardando aceite do prestador';
     }
     if (activePurchase.status === 'ACCEPTED') {
-      return 'Registrar pagamento combinado';
+      return 'Iniciar serviço';
     }
     return 'Acompanhar solicitação';
   }, [activePurchase, isCheckingRequest, isSubmitting]);
@@ -69,7 +69,7 @@ function ServiceDetail() {
     }
 
     if (activePurchase.status === 'ACCEPTED') {
-      return 'Sua solicitação foi aceita. Em Minhas solicitações, registre a confirmação do pagamento combinado diretamente com o prestador.';
+      return 'Sua solicitação foi aceita. Em Minhas solicitações, selecione Iniciar serviço para colocá-la em andamento.';
     }
 
     return 'O serviço está em andamento. Acompanhe a solicitação ou registre sua conclusão em Minhas solicitações.';
@@ -141,7 +141,7 @@ function ServiceDetail() {
       return;
     }
     if (user?.id === seller.id) {
-      addToast('error', 'Voce nao pode iniciar chat com seu proprio perfil.');
+      addToast('error', 'Você não pode iniciar chat com seu próprio perfil.');
       return;
     }
     navigate(`/conversas/${seller.id}`);
@@ -287,7 +287,7 @@ function ServiceDetail() {
               <div className="h-10 w-px bg-border hidden sm:block" />
 
               <div className="text-sm font-medium">
-                {reviewCount} pedidos na fila
+                {reviewCount} {reviewCount === 1 ? 'pedido' : 'pedidos'} na fila
               </div>
             </div>
           </div>

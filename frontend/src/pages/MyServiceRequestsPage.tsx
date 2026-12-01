@@ -57,7 +57,7 @@ const STATUS_CONFIG: Record<ServiceRequestStatus, { label: string; icon: typeof 
     dot: 'bg-yellow-400',
   },
   ACCEPTED: {
-    label: 'Aguardando pagamento',
+    label: 'Aguardando início',
     icon: Clock,
     classes: 'text-blue-400 bg-blue-400/10 border-blue-400/20',
     dot: 'bg-blue-400',
@@ -191,13 +191,13 @@ function ConfirmModal({ action, order, onConfirm, onCancel }: {
         </div>
 
         <h3 className="text-xl font-bold text-center mb-2">
-          {isPayment ? 'Registrar confirmação de pagamento?' : isConclude ? 'Marcar como concluído?' : 'Cancelar pedido?'}
+          {isPayment ? 'Iniciar serviço?' : isConclude ? 'Marcar como concluído?' : 'Cancelar pedido?'}
         </h3>
         <p className="text-muted-foreground text-center text-sm mb-6 leading-relaxed">
           {isPayment ? (
             <>
-              Ao confirmar o pagamento combinado diretamente com o prestador para{' '}
-              <span className="text-foreground font-medium">"{order.serviceName}"</span>, você registrará essa informação. A plataforma não processa pagamentos. A
+              Ao iniciar o serviço{' '}
+              <span className="text-foreground font-medium">"{order.serviceName}"</span>, a
               solicitação passará para <span className="text-foreground font-medium">em andamento</span>.
             </>
           ) : isConclude ? (
@@ -232,7 +232,7 @@ function ConfirmModal({ action, order, onConfirm, onCancel }: {
                 : 'bg-red-500 hover:bg-red-600 shadow-[0_0_15px_rgba(239,68,68,0.3)]'
             )}
           >
-            {isPayment ? 'Registrar e iniciar' : isConclude ? 'Confirmar' : 'Cancelar pedido'}
+            {isPayment ? 'Iniciar serviço' : isConclude ? 'Confirmar' : 'Cancelar pedido'}
           </button>
         </div>
       </motion.div>
@@ -562,7 +562,7 @@ export default function MyServiceRequestsPage() {
       addToast(
         'success',
         action === 'pago'
-          ? 'Confirmação registrada e serviço iniciado'
+          ? 'Serviço iniciado'
           : action === 'concluido'
             ? 'Pedido marcado como concluído'
             : 'Pedido cancelado com sucesso',
@@ -808,7 +808,7 @@ export default function MyServiceRequestsPage() {
                                 className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 border border-primary/20 text-primary text-sm font-medium hover:bg-primary/20 hover:shadow-[0_0_12px_rgba(0,212,255,0.25)] transition-all"
                               >
                                 <ShoppingBag className="w-4 h-4" />
-                                Registrar e iniciar
+                                Iniciar serviço
                               </button>
                               <button
                                 onClick={() => setConfirmModal({ orderId: order.id, action: 'cancelado' })}

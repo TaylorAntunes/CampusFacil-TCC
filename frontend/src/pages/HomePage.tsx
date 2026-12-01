@@ -44,7 +44,7 @@ const STATUS_STYLE: Record<ServiceRequestStatus, { label: string; cls: string; d
     dot: 'bg-yellow-400',
   },
   ACCEPTED: {
-    label: 'Aguardando pagamento',
+    label: 'Aguardando início',
     cls: 'text-blue-400 bg-blue-400/10 border-blue-400/20',
     dot: 'bg-blue-400',
   },
@@ -364,7 +364,7 @@ export function HomePage() {
     {
       icon: Star,
       label: 'Avaliação Média',
-      value: stats ? stats.rating.toFixed(1) : '0.0',
+      value: stats ? stats.rating.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : '0,0',
       sub: 'baseado em avaliações',
       color: 'bg-orange-400/10 text-orange-400',
       delay: 0.24,
@@ -488,7 +488,7 @@ export function HomePage() {
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(220 15% 14%)" />
                 <XAxis dataKey="month" tick={{ fill: 'hsl(210 15% 60%)', fontSize: 12 }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fill: 'hsl(210 15% 60%)', fontSize: 11 }} axisLine={false} tickLine={false} tickFormatter={(v) => `R$${(v / 1000).toFixed(0)}k`} />
+                <YAxis tick={{ fill: 'hsl(210 15% 60%)', fontSize: 11 }} axisLine={false} tickLine={false} tickFormatter={(v) => `R$ ${Number(v).toLocaleString('pt-BR', { maximumFractionDigits: 2 })}`} />
                 <Tooltip
                   content={<ChartTooltip />}
                   cursor={{ fill: 'hsl(220 15% 14% / 0.35)' }}
@@ -515,7 +515,7 @@ export function HomePage() {
               <BarChart data={categoryData} margin={{ top: 5, right: 5, bottom: 0, left: -25 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="hsl(220 15% 14%)" />
                 <XAxis dataKey="cat" tick={{ fill: 'hsl(210 15% 60%)', fontSize: 12 }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fill: 'hsl(210 15% 60%)', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <YAxis allowDecimals={false} tick={{ fill: 'hsl(210 15% 60%)', fontSize: 11 }} axisLine={false} tickLine={false} />
                 <Tooltip content={<ChartTooltip />} />
                 <Bar dataKey="vendas" radius={[6, 6, 0, 0]} activeBar={false}>
                   {categoryData.map((_, index) => (
@@ -717,7 +717,7 @@ export function HomePage() {
                       <div className="flex items-center gap-1.5 mt-0.5">
                         <Star className="w-3 h-3 text-yellow-400 fill-current" />
                         <span className="text-xs text-muted-foreground">
-                          {(service.rating ?? 0).toFixed(1)} · {service.reviewCount ?? service.reviews?.length ?? 0} reviews
+                          {(service.rating ?? 0).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} · {service.reviewCount ?? service.reviews?.length ?? 0} {(service.reviewCount ?? service.reviews?.length ?? 0) === 1 ? 'avaliação' : 'avaliações'}
                         </span>
                       </div>
                     </div>

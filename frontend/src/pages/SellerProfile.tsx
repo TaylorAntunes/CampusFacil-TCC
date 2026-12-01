@@ -194,8 +194,8 @@ function EditProfileModal({
       setField('avatar_url', uploadedAvatarUrl);
     } catch (error) {
       const message = axios.isAxiosError<{ message?: string }>(error)
-        ? error.response?.data?.message || 'Nao foi possivel enviar a foto de perfil.'
-        : 'Nao foi possivel enviar a foto de perfil.';
+        ? error.response?.data?.message || 'Não foi possível enviar a foto de perfil.'
+        : 'Não foi possível enviar a foto de perfil.';
       setAvatarError(message);
     } finally {
       setIsUploadingAvatar(false);
@@ -562,7 +562,7 @@ export default function SellerProfile() {
 
   const handleOpenChat = () => {
     if (seller?.id && user?.id === seller.id) {
-      addToast('error', 'Voce nao pode iniciar chat com seu proprio perfil.');
+      addToast('error', 'Você não pode iniciar chat com seu próprio perfil.');
       return;
     }
 
@@ -593,8 +593,8 @@ export default function SellerProfile() {
     } catch (error) {
       console.error(error);
       const message = axios.isAxiosError<{ message?: string }>(error)
-        ? error.response?.data?.message || 'Nao foi possivel atualizar o perfil.'
-        : 'Nao foi possivel atualizar o perfil.';
+        ? error.response?.data?.message || 'Não foi possível atualizar o perfil.'
+        : 'Não foi possível atualizar o perfil.';
       addToast('error', message);
       throw error;
     }
@@ -621,8 +621,8 @@ export default function SellerProfile() {
     } catch (error) {
       console.error(error);
       const message = axios.isAxiosError<{ message?: string }>(error)
-        ? error.response?.data?.message || 'Nao foi possivel enviar a foto de perfil.'
-        : 'Nao foi possivel enviar a foto de perfil.';
+        ? error.response?.data?.message || 'Não foi possível enviar a foto de perfil.'
+        : 'Não foi possível enviar a foto de perfil.';
       addToast('error', message);
       throw error;
     }
@@ -678,7 +678,7 @@ export default function SellerProfile() {
 
               <div className="mb-3 flex items-center justify-center text-sm text-primary">
                 <ShieldCheck className="mr-1 h-4 w-4" />
-                Perfil publico ativo
+                Perfil público ativo
               </div>
 
               <StarRating
@@ -762,9 +762,9 @@ export default function SellerProfile() {
           <div className="lg:col-span-3">
             <div className="mb-8 flex items-center justify-between">
               <div>
-                <h2 className="text-2xl font-bold">Servicos de {seller.name}</h2>
+                <h2 className="text-2xl font-bold">Serviços de {seller.name}</h2>
                 <p className="text-sm text-muted-foreground">
-                  {services.length} servico{services.length !== 1 ? 's' : ''} publicado
+                  {services.length} serviço{services.length !== 1 ? 's' : ''} publicado
                   {services.length !== 1 ? 's' : ''}
                 </p>
               </div>
@@ -778,7 +778,7 @@ export default function SellerProfile() {
               </div>
             ) : (
               <div className="rounded-2xl border border-dashed border-border bg-card/50 p-10 text-center">
-                <p className="text-lg font-semibold">Nenhum servico publicado</p>
+                <p className="text-lg font-semibold">Nenhum serviço publicado</p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Este participante ainda não possui anúncios ativos.
                 </p>

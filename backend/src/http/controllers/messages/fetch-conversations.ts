@@ -4,7 +4,6 @@ import { prisma } from '@/lib/prisma'
 const userSelect = {
   id: true,
   name: true,
-  email: true,
   avatar_url: true,
 } as const
 

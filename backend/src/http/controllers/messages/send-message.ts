@@ -10,7 +10,6 @@ const bodySchema = z.object({
 const userSelect = {
   id: true,
   name: true,
-  email: true,
   avatar_url: true,
 } as const
 

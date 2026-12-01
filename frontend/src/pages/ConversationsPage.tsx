@@ -160,7 +160,7 @@ export default function ConversationsPage() {
         }
       } catch (error) {
         console.error(error);
-        addToast('error', 'Nao foi possivel carregar as conversas.');
+        addToast('error', 'Não foi possível carregar as conversas.');
       } finally {
         if (isMounted) {
           setIsLoadingConversations(false);
@@ -210,7 +210,7 @@ export default function ConversationsPage() {
         requestAnimationFrame(() => scrollToBottom('auto'));
       } catch (error) {
         console.error(error);
-        addToast('error', 'Nao foi possivel carregar esta conversa.');
+        addToast('error', 'Não foi possível carregar esta conversa.');
       } finally {
         if (isMounted) {
           setIsLoadingMessages(false);
@@ -348,7 +348,7 @@ export default function ConversationsPage() {
 
     if (!participantId || !trimmedDraft) return;
     if (participantId === user?.id) {
-      addToast('error', 'Voce nao pode enviar mensagem para si mesmo.');
+      addToast('error', 'Você não pode enviar mensagem para si mesmo.');
       return;
     }
 
@@ -381,7 +381,7 @@ export default function ConversationsPage() {
       requestAnimationFrame(() => scrollToBottom());
     } catch (error) {
       console.error(error);
-      addToast('error', 'Nao foi possivel enviar a mensagem.');
+      addToast('error', 'Não foi possível enviar a mensagem.');
     } finally {
       setIsSending(false);
     }
@@ -416,7 +416,7 @@ export default function ConversationsPage() {
                 <div>
                   <h2 className="font-semibold">Inbox</h2>
                   <p className="text-xs text-muted-foreground">
-                    Fale com interessados no seu servico
+                    Fale com interessados no seu serviço
                   </p>
                 </div>
               </div>
@@ -502,7 +502,7 @@ export default function ConversationsPage() {
                       {participant.name}
                     </p>
                     <p className="truncate text-sm text-muted-foreground">
-                      {participant.email || 'Participante do CampusFácil'}
+                      Participante do CampusFácil
                     </p>
                   </div>
                 </div>
@@ -587,7 +587,7 @@ export default function ConversationsPage() {
                                   )}
                                 >
                                   {ownMessage
-                                    ? user?.name ?? 'Voce'
+                                    ? user?.name ?? 'Você'
                                     : messageAuthor.name}
                                 </p>
                                 <p className="whitespace-pre-wrap break-words">

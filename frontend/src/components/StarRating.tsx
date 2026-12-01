@@ -24,7 +24,7 @@ export function StarRating({ rating, count, className, showCount = true }: StarR
           <Star key={`empty-${i}`} className="w-4 h-4 text-muted" />
         ))}
       </div>
-      <span className="text-sm font-medium text-foreground ml-1">{rating.toFixed(1)}</span>
+      <span className="text-sm font-medium text-foreground ml-1">{rating.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</span>
       {showCount && count !== undefined && (
         <span className="text-sm text-muted-foreground ml-1">({count})</span>
       )}

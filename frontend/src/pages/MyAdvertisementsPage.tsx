@@ -447,7 +447,7 @@ export default function MyAdvertisementsPage() {
             const ratingSum = (listing.reviews ?? []).reduce((sum, review) => sum + review.rating, 0);
             return acc + (reviews > 0 ? ratingSum / reviews : 0);
           }, 0) / listings.length
-        ).toFixed(1)
+        ).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
       : '—';
 
   const formatRating = (listing: Advertisement) => {
@@ -605,7 +605,7 @@ export default function MyAdvertisementsPage() {
                       </div>
                       <div className="flex items-center gap-1 text-muted-foreground text-xs">
                         <TrendingUp className="w-3.5 h-3.5" />
-                        {formatReviewCount(listing)} avaliações
+                        {formatReviewCount(listing)} {formatReviewCount(listing) === 1 ? 'avaliação' : 'avaliações'}
                       </div>
                     </div>
 

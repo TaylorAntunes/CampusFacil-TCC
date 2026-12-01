@@ -219,7 +219,7 @@ function NotificationDropdown() {
                 <h3 className="text-sm font-bold">Notificações</h3>
                 {unread > 0 && (
                   <span className="text-xs px-2 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
-                    {unread} novas
+                    {`${unread} ${unread === 1 ? 'nova' : 'novas'}`}
                   </span>
                 )}
               </div>
